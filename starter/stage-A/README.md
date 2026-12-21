@@ -11,18 +11,20 @@
 ```
 Show me your plan and ask me up to 3 questions first.
 
-GOAL     Turn my question in notes/idea.md into one researchable
-         question for a 10-page proposal.
-FILES    CLAUDE.md; notes/idea.md; lit/seed/ (the paper)
-EXAMPLE  question.md: descriptive, explanatory and causal
-         versions, one line each
-RULES    Do not choose for me. 3–4 rival explanations, each with
-         a prediction the others do not make. Find each
-         version's data, free or paid; no guessing.
-OUTPUT   question.md: the versions, the rival explanations and
-         the data each needs
-DONE     Each explanation predicts something different; each
-         version names its data and whether it is free.
+GOAL     Turn my question in notes/idea.md into one
+         researchable question, for a 10-page proposal
+         my supervisor will read.
+FILES    rules file; notes/idea.md; lit/seed/ (the paper)
+EXAMPLE  A template for question.md: descriptive,
+         explanatory and causal versions, one line each
+RULES    Do not choose. 3–4 rival explanations, each
+         with a prediction the others do not make. Find
+         each version’s data, free or paid; no guessing.
+OUTPUT   question.md, one page: the versions, the rival
+         explanations and the data each needs
+DONE     Script: none at this stage.
+         Me: each explanation predicts something the
+         others do not; each version names its data.
 ```
 
 ## Keep it small

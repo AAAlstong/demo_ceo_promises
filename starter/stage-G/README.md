@@ -5,18 +5,20 @@
 ```
 Show me your plan and ask me up to 3 questions first.
 
-GOAL     A proposal of up to 10 pages from my files, to review
-         against my starting question.
-FILES    notes/idea.md, question.md, lit/, theory.md, plan.md,
-         output/, logs/
-EXAMPLE  Sections: question, literature, theory, data, method,
-         pilot, timeline, risks, AI use
-RULES    Cite only lit/papers.md; numbers only from logs/ or
-         output/, each with its source. Add no idea not in my
-         files. Mark doubts [CHECK].
-OUTPUT   proposal.md
-DONE     A script finds every citation in papers.md and every
-         number in its source file.
+GOAL     A proposal of up to 10 pages from my files,
+         for my supervisor, to review against my
+         starting question.
+FILES    notes/idea.md, question.md, lit/, theory.md,
+         plan.md, output/, logs/
+EXAMPLE  Sections: question, literature, theory, data,
+         method, pilot, timeline, risks, AI use
+RULES    Cite only lit/papers.md; numbers only from
+         logs/ or output/, each with its source. Add no
+         idea not in my files. Mark doubts [CHECK].
+OUTPUT   proposal.md, up to 10 pages
+DONE     Script: every citation is in papers.md and
+         every number is in its source file.
+         Me: it still answers my starting question.
 ```
 
 ## Keep it small

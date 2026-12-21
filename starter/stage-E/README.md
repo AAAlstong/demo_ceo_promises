@@ -10,17 +10,19 @@
 ```
 Show me your plan and ask me up to 3 questions first.
 
-GOAL     A small real sample for plan.md, small enough to check
-         by hand.
-FILES    CLAUDE.md, plan.md, data/raw/
-EXAMPLE  DATA_SOURCES.md: source, variables, coverage, access,
-         licence, how it joins
-RULES    Free data only. Show how sources join; flag unsure
-         matches. Contact details from .env, never printed.
-OUTPUT   The sample in data/derived/; downloads in data/raw/;
-         a log
-DONE     The log shows rows, files and counts; I checked the
-         unsure matches; a rerun gives the same files.
+GOAL     A small real sample for plan.md, small enough
+         to check by hand, for the pilot in my proposal.
+FILES    rules file; plan.md; data/raw/
+EXAMPLE  DATA_SOURCES.md: source, variables, coverage,
+         access, licence, how it joins
+RULES    Free data only. Show how sources join; flag
+         unsure matches. Contact details from .env,
+         never printed.
+OUTPUT   The sample (see "Keep it small") in
+         data/derived/; downloads in data/raw/; a log
+DONE     Script: a rerun gives the same files; the log
+         shows firms, files and counts.
+         Me: I checked every unsure match by hand.
 ```
 
 ## Keep it small

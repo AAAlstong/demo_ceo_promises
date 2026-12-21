@@ -5,18 +5,19 @@
 ```
 Show me your plan and ask me up to 3 questions first.
 
-GOAL     A verified reading list and a gap statement, for the
-         literature section of my proposal.
-FILES    CLAUDE.md, question.md, the paper in lit/seed/
-EXAMPLE  Summaries: title, year, DOI, question, data, method,
-         finding, limitation
-RULES    Propose 3 streams, one outside my field; I approve.
-         One sub-agent per stream. Only OpenAlex results.
-         Do not choose a gap.
-OUTPUT   lit/papers.md (max 30, with DOIs); lit/gap.md (gap
-         map, 3-sentence statement)
-DONE     A script checks every DOI and title; report what you
-         dropped and why.
+GOAL     A verified reading list and a gap statement,
+         for the literature section of my proposal.
+FILES    rules file; question.md; the paper in lit/seed/
+EXAMPLE  Summaries: title, year, DOI, question, data,
+         method, finding, limitation
+RULES    Propose 3 streams, one outside my field; I
+         approve. One sub-agent per stream. Only
+         OpenAlex results. Do not choose a gap.
+OUTPUT   lit/papers.md (max 30, with DOIs);
+         lit/gap.md (gap map, 3-sentence statement)
+DONE     Script: every DOI exists and its title matches;
+         report what you dropped and why.
+         Me: the 3 closest papers leave my gap open.
 ```
 
 ## Keep it small

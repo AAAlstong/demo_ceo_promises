@@ -5,19 +5,21 @@
 ```
 Show me your plan and ask me up to 3 questions first.
 
-GOAL     Turn my question into a mechanism, 2–3 hypotheses and
-         a contribution.
-FILES    CLAUDE.md (field, units), question.md, lit/gap.md,
-         the 3 closest papers
-EXAMPLE  H1: [who] [does what] [when], because [mechanism].
-         Expected sign: [+ or −].
-RULES    Theories from lit/ only. For each: field, level, key
-         paper; flag levels unlike my units. Then 2 sub-agents
-         review as rival camps.
-OUTPUT   theory.md: fit table, causal chain, hypotheses with
-         signs, critiques table
-DONE     Every theory has a field, a level and a paper; every
-         critique is answered or marked open.
+GOAL     Turn my question into a mechanism, 2–3
+         hypotheses and a contribution, for the theory
+         section of my proposal.
+FILES    rules file (field, units); question.md;
+         lit/gap.md; the 3 closest papers
+EXAMPLE  H1: [who] [does what] [when], because
+         [mechanism]. Expected sign: [+ or −].
+RULES    Theories from lit/ only. For each: field, level,
+         key paper; flag levels unlike my units.
+         Then 2 sub-agents review as rival camps.
+OUTPUT   theory.md, at most 3 pages: fit table, causal
+         chain, hypotheses with signs, critiques table
+DONE     Script: every theory name is in its key paper.
+         Me: each hypothesis says what would refute it;
+         every critique is answered or marked open.
 ```
 
 ## Keep it small
