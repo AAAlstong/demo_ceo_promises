@@ -1,0 +1,20 @@
+Link 1 rejected candidates (all seen in OpenAlex results)
+W7138830708 Majzoubi, Murray & Mayew 2026 SMJ - seed paper itself; excluded from the candidate list.
+W4382679985 Keum & Ryan 2023 Org Sci (goals toward $100M revenue) - about internal goal setting, not public executive promises.
+W3123517884 Brochet et al. 2015 RAST (disclosure horizon, myopia) - fits link 3 better (short-termism and investment).
+W2893422660 Bochkay et al. 2018 TAR (CEO disclosure style) - style dynamics, not commitments; lower priority.
+W2312893499 Allee & DeAngelis 2015 JAR (tone dispersion) - narrative structure, not commitments.
+W2737266010 Crilly 2017 SMJ (time and space in strategy discourse) - intertemporal framing; weaker link to promises.
+W2744402935 Wenzel & Koch 2017 SMJ (keynote speeches) - qualitative genre study; Whittington 2016 covers CEO strategy presentations.
+W7166663470 Mayew et al. 2026 RAST (guidance reports) - about analyst guidance reports; better for link 2.
+W4293230564 Aghamolla & Hashimoto 2022 CAR (myopia, guidance, investment) - fits link 3 (investment after guidance).
+W4411008067 Kim, Min & Uchida 2025 RMS (targets after previous target misses) - fits link 3 (behaviour after missed targets).
+W2552585958 Ying, Marinovic & Varas 2017 TAR (reputation-based credibility) - analytical financial-reporting model; tangential.
+W3136057679 Aghamolla et al. 2021 RAND (counter-signaling in forecasts) - economics theory; lower priority than management/accounting empirics.
+W3164237396 Park, Chung & Rajagopalan 2021 SMJ (attributions and dismissal) - fits link 2 (boards).
+W4390661219 Mekhaimer et al. 2024 TAR (political uncertainty obfuscates narratives) - obfuscation driven by macro uncertainty; tangential.
+W4306708309 Schneemeier 2022 MS (voluntary precision disclosure) - theory model; lower priority.
+W3138792585 Guo & Cannella 2021 JMS (COVID and corporate communication) - commentary/perspective piece.
+Strategic-ambiguity semantic search results (Hansson 2015; Bach et al. 2025; etc.) - political/linguistic discourse, not executives or firms.
+ESG/climate pledge papers (e.g., W7163264216, W3124184790 Ioannou et al. 2015) - firm sustainability targets, outside CEO strategic-promise scope.
+Seed references outside link 1 (LLM/NLP methods, Baker et al. EPU, political-pledge studies W2786444866, W3183712876) - methods or non-corporate.

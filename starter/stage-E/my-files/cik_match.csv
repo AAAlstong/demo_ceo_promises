@@ -1,0 +1,1662 @@
+gvkey,companyname,cik,status,reason,cik_from_links,cik_from_names
+1004,AAR Corp.,1750.0,certain,dismissal link and name match agree,1750,1750
+1045,American Airlines Group Inc.,6201.0,certain,dismissal link and name match agree,6201,6201
+1075,Pinnacle West Capital Corporation,764622.0,uncertain,"agree, but dismissal links list 2 CIKs",7286;764622,764622
+1076,"PROG Holdings, Inc.",1808834.0,certain,dismissal link and name match agree,1808834,1808834
+1078,Abbott Laboratories,1800.0,certain,dismissal link and name match agree,1800,1800
+1161,"Advanced Micro Devices, Inc.",2488.0,certain,dismissal link and name match agree,2488,2488
+1209,"Air Products and Chemicals, Inc.",2969.0,certain,dismissal link and name match agree,2969,2969
+1230,"Alaska Air Group, Inc.",766421.0,certain,dismissal link and name match agree,766421,766421
+1254,"Matson, Inc.",3453.0,certain,dismissal link and name match agree,3453,3453
+1300,Honeywell International Inc.,773840.0,certain,dismissal link and name match agree,773840,773840
+1327,"Skyworks Solutions, Inc.",4127.0,certain,dismissal link and name match agree,4127,4127
+1380,Hess Corporation,,none,no CIK found,,
+1410,ABM Industries Incorporated,771497.0,uncertain,dismissal link only (no current SEC name match),771497,
+1414,"Primerica, Inc.",1475922.0,uncertain,name match only,,1475922
+1440,"American Electric Power Company, Inc.",4904.0,certain,dismissal link and name match agree,4904,4904
+1447,American Express Company,4962.0,uncertain,name match only,,4962
+1449,Aflac Incorporated,,none,no CIK found,,
+1487,"American International Group, Inc.",5272.0,uncertain,name match only,,5272
+1585,American Vanguard Corporation,5981.0,uncertain,name match only,,5981
+1598,"AMETEK, Inc.",1037868.0,certain,dismissal link and name match agree,1037868,1037868
+1602,Amgen Inc.,318154.0,certain,dismissal link and name match agree,318154,318154
+1632,"Analog Devices, Inc.",6281.0,certain,dismissal link and name match agree,6281,6281
+1659,"The Andersons, Inc.",821026.0,certain,dismissal link and name match agree,821026,821026
+1661,Nabors Industries Ltd.,1163739.0,uncertain,name match only,,1163739
+1678,APA Corporation,1841666.0,uncertain,name match only,,1841666
+1686,"Apogee Enterprises, Inc.",6845.0,certain,dismissal link and name match agree,6845,6845
+1690,Apple Inc.,320193.0,certain,dismissal link and name match agree,320193,320193
+1704,"Applied Materials, Inc.",6951.0,certain,dismissal link and name match agree,6951,6951
+1706,Enerpac Tool Group Corp.,6955.0,certain,dismissal link and name match agree,6955,6955
+1722,Archer-Daniels-Midland Company,7084.0,certain,dismissal link and name match agree,7084,7084
+1743,ArcBest Corporation,894405.0,certain,dismissal link and name match agree,894405,894405
+1773,"Arrow Electronics, Inc.",7536.0,certain,dismissal link and name match agree,7536,7536
+1794,Ashland Inc.,1674862.0,certain,dismissal link and name match agree,1674862,1674862
+1864,REX American Resources Corporation,744187.0,certain,dismissal link and name match agree,744187,744187
+1878,"Autodesk, Inc.",769397.0,certain,dismissal link and name match agree,769397,769397
+1891,"Automatic Data Processing, Inc.",8670.0,certain,dismissal link and name match agree,8670,8670
+1913,Avery Dennison Corporation,8818.0,certain,dismissal link and name match agree,8818,8818
+1919,"Avnet, Inc.",8858.0,certain,dismissal link and name match agree,8858,8858
+1926,AZZ Inc.,8947.0,certain,dismissal link and name match agree,8947,8947
+1968,"Badger Meter, Inc.",9092.0,certain,dismissal link and name match agree,9092,9092
+1979,Balchem Corporation,9326.0,certain,dismissal link and name match agree,9326,9326
+1988,Ball Corporation,9389.0,certain,dismissal link and name match agree,9389,9389
+2002,"Popular, Inc.",763901.0,uncertain,name match only,,763901
+2005,Bank of Hawaii Corporation,46195.0,uncertain,name match only,,46195
+2019,The Bank of New York Mellon Corporation,1390777.0,uncertain,name match only,,1390777
+2049,Barnes Group Inc.,9984.0,uncertain,dismissal link only (no current SEC name match),9984,
+2055,Barrick Gold Corporation,,none,no CIK found,,
+2086,Baxter International Inc.,10456.0,certain,dismissal link and name match agree,10456,10456
+2101,"Applied Industrial Technologies, Inc.",109563.0,certain,dismissal link and name match agree,109563,109563
+2111,"Becton, Dickinson and Company",10795.0,certain,dismissal link and name match agree,10795,10795
+2124,Bel Fuse Inc.,729580.0,uncertain,name match only,,729580
+2136,Verizon Communications Inc.,732712.0,certain,dismissal link and name match agree,732712,732712
+2184,"Best Buy Co., Inc.",764478.0,certain,dismissal link and name match agree,764478,764478
+2220,"Bio-Rad Laboratories, Inc.",12208.0,certain,dismissal link and name match agree,12208,12208
+2259,Black Hills Corporation,1130464.0,uncertain,dismissal link only (no current SEC name match),1130464,
+2269,"H&R Block, Inc.",12659.0,certain,dismissal link and name match agree,12659,12659
+2270,Valaris Limited,,none,no CIK found,,
+2285,The Boeing Company,12927.0,certain,dismissal link and name match agree,12927,12927
+2312,Robert Half Inc.,315213.0,certain,dismissal link and name match agree,315213,315213
+2352,Brady Corporation,746598.0,certain,dismissal link and name match agree,746598,746598
+2403,Bristol-Myers Squibb Company,14272.0,certain,dismissal link and name match agree,14272,14272
+2435,Brown-Forman Corporation,14693.0,certain,dismissal link and name match agree,14693,14693
+2436,"Caleres, Inc.",14707.0,certain,dismissal link and name match agree,14707,14707
+2444,Brunswick Corporation,14930.0,certain,dismissal link and name match agree,14930,14930
+2448,Materion Corporation,1104657.0,certain,dismissal link and name match agree,1104657,1104657
+2497,"MasTec, Inc.",15615.0,certain,dismissal link and name match agree,15615,15615
+2504,Unisys Corporation,746838.0,certain,dismissal link and name match agree,746838,746838
+2536,"LiveRamp Holdings, Inc.",733269.0,uncertain,dismissal link only (no current SEC name match),733269,
+2547,The Cigna Group,1739940.0,uncertain,name match only,,1739940
+2558,CNA Financial Corporation,21175.0,uncertain,name match only,,21175
+2574,CSX Corporation,277948.0,certain,dismissal link and name match agree,277948,277948
+2577,CTS Corporation,26058.0,certain,dismissal link and name match agree,26058,26058
+2593,Cabot Corporation,16040.0,certain,dismissal link and name match agree,16040,16040
+2596,CACI International Inc,16058.0,certain,dismissal link and name match agree,16058,16058
+2615,CalAmp Corp.,730255.0,uncertain,dismissal link only (no current SEC name match),730255,
+2628,California Water Service Group,1035201.0,uncertain,dismissal link only (no current SEC name match),1035201,
+2663,Campbell Soup Company,16732.0,uncertain,dismissal link only (no current SEC name match),16732,
+2710,"Constellation Brands, Inc.",16918.0,certain,dismissal link and name match agree,16918,16918
+2751,"Cardinal Health, Inc.",721371.0,certain,dismissal link and name match agree,721371,721371
+2771,Carlisle Companies Incorporated,790051.0,uncertain,dismissal link only (no current SEC name match),790051,
+2787,Carpenter Technology Corporation,17843.0,certain,dismissal link and name match agree,17843,17843
+2807,"Casey's General Stores, Inc.",726958.0,certain,dismissal link and name match agree,726958,726958
+2817,Caterpillar Inc.,18230.0,certain,dismissal link and name match agree,18230,18230
+2820,"Cavco Industries, Inc.",278166.0,certain,dismissal link and name match agree,278166,278166
+2859,Cleco Corporate Holdings LLC,18672.0,uncertain,dismissal link only (no current SEC name match),18672;1089819,
+2884,"Lumen Technologies, Inc.",18926.0,certain,dismissal link and name match agree,18926,18926
+2960,Chemed Corporation,19584.0,uncertain,name match only,,19584
+2968,JPMorgan Chase & Co.,19617.0,uncertain,name match only,,19617
+2986,Chesapeake Utilities Corporation,19745.0,certain,dismissal link and name match agree,19745,19745
+2991,Chevron Corporation,93410.0,certain,dismissal link and name match agree,93410,93410
+3007,"Brinker International, Inc.",703351.0,certain,dismissal link and name match agree,703351,703351
+3026,"Church & Dwight Co., Inc.",313927.0,certain,dismissal link and name match agree,313927,313927
+3028,Churchill Downs Incorporated,20212.0,uncertain,dismissal link only (no current SEC name match),20212,
+3062,Cintas Corporation,723254.0,uncertain,name match only,,723254
+3105,"iHeartMedia, Inc.",1400891.0,certain,dismissal link and name match agree,1400891,1400891
+3107,Cleveland-Cliffs Inc.,764065.0,certain,dismissal link and name match agree,764065,764065
+3121,The Clorox Company,21076.0,certain,dismissal link and name match agree,21076,21076
+3144,The Coca-Cola Company,21344.0,certain,dismissal link and name match agree,21344,21344
+3153,"Coeur Mining, Inc.",215466.0,certain,dismissal link and name match agree,215466,215466
+3158,"Cohu, Inc.",21535.0,certain,dismissal link and name match agree,21535,21535
+3170,Colgate-Palmolive Company,21665.0,certain,dismissal link and name match agree,21665,21665
+3221,Aon plc,315293.0,uncertain,name match only,,315293
+3226,Comcast Corporation,1166691.0,certain,dismissal link and name match agree,1166691,1166691
+3231,Comerica Incorporated,,none,no CIK found,,
+3243,Citigroup Inc.,831001.0,uncertain,name match only,,831001
+3246,Commercial Metals Company,22444.0,certain,dismissal link and name match agree,22444,22444
+3278,"Avis Budget Group, Inc.",723612.0,certain,dismissal link and name match agree,723612,723612
+3336,DXC Technology Company,1688568.0,certain,dismissal link and name match agree,1688568,1688568
+3342,"Computer Task Group, Incorporated",23111.0,uncertain,dismissal link only (no current SEC name match),23111,
+3358,Comtech Telecommunications Corp.,23197.0,certain,dismissal link and name match agree,23197,23197
+3362,"Conagra Brands, Inc.",23217.0,certain,dismissal link and name match agree,23217,23217
+3382,"Shutterstock, Inc.",1549346.0,certain,dismissal link and name match agree,1549346,1549346
+3439,CMS Energy Corporation,76063.0,uncertain,sources disagree,76063;201533,811156
+3504,"The Cooper Companies, Inc.",711404.0,certain,dismissal link and name match agree,711404,711404
+3505,Molson Coors Beverage Company,24545.0,certain,dismissal link and name match agree,24545,24545
+3532,Corning Incorporated,24741.0,uncertain,dismissal link only (no current SEC name match),24741,
+3562,Cousins Properties Incorporated,,none,no CIK found,,
+3570,"Cracker Barrel Old Country Store, Inc.",1067294.0,certain,dismissal link and name match agree,1067294,1067294
+3580,Crane Company,25445.0,uncertain,sources disagree,25445,1944013
+3619,"Crown Holdings, Inc.",1219601.0,certain,dismissal link and name match agree,1219601,1219601
+3643,"Cullen/Frost Bankers, Inc.",39263.0,uncertain,name match only,,39263
+3650,Cummins Inc.,26172.0,certain,dismissal link and name match agree,26172,26172
+3662,Curtiss-Wright Corporation,26324.0,certain,dismissal link and name match agree,26324,26324
+3708,The Wendy's Company,30697.0,certain,dismissal link and name match agree,30697,30697
+3734,Dana Incorporated,26780.0,uncertain,dismissal link only (no current SEC name match),26780,
+3735,Danaher Corporation,313616.0,certain,dismissal link and name match agree,313616,313616
+3813,Target Corporation,27419.0,certain,dismissal link and name match agree,27419,27419;1586554
+3835,Deere & Company,315189.0,certain,dismissal link and name match agree,315189,315189
+3851,"Delta Air Lines, Inc.",27904.0,certain,dismissal link and name match agree,27904,27904
+3863,Deluxe Corporation,27996.0,certain,dismissal link and name match agree,27996,27996
+3897,DTE Energy Company,936340.0,uncertain,"agree, but dismissal links list 2 CIKs",28385;936340,936340
+3905,Adtalem Global Education Inc.,730464.0,uncertain,dismissal link only (no current SEC name match),730464,
+3937,"Pyxus International, Inc.",939930.0,certain,dismissal link and name match agree,939930,939930
+3946,"Diebold Nixdorf, Incorporated",28823.0,uncertain,dismissal link only (no current SEC name match),28823,
+3969,Diodes Incorporated,29002.0,uncertain,dismissal link only (no current SEC name match),29002,
+3980,The Walt Disney Company,1744489.0,certain,dismissal link and name match agree,1744489,1744489
+4001,"The Dixie Group, Inc.",29332.0,uncertain,name match only,,29332
+4016,Dollar General Corporation,29534.0,certain,dismissal link and name match agree,29534,29534
+4029,"Dominion Energy, Inc.",715957.0,certain,dismissal link and name match agree,715957,715957
+4036,"Donaldson Company, Inc.",29644.0,certain,dismissal link and name match agree,29644,29644
+4058,Dover Corporation,29905.0,certain,dismissal link and name match agree,29905,29905
+4060,"DuPont de Nemours, Inc.",1666700.0,certain,dismissal link and name match agree,1666700,1666700
+4066,Omnicom Group Inc.,29989.0,uncertain,name match only,,29989
+4093,Duke Energy Corporation,1326160.0,certain,dismissal link and name match agree,1326160,1326160
+4094,"Dun & Bradstreet Holdings, Inc.",,none,no CIK found,,
+4108,Flowserve Corporation,30625.0,certain,dismissal link and name match agree,30625,30625
+4115,"Dycom Industries, Inc.",67215.0,certain,dismissal link and name match agree,67215,67215
+4145,"Revvity, Inc.",31791.0,certain,dismissal link and name match agree,31791,31791
+4193,"EastGroup Properties, Inc.",49600.0,uncertain,name match only,,49600
+4194,Eastman Kodak Company,31235.0,certain,dismissal link and name match agree,31235,31235
+4199,Eaton Corporation plc,1551182.0,uncertain,name match only,,1551182
+4213,Ecolab Inc.,31462.0,certain,dismissal link and name match agree,31462,31462
+4321,Emerson Electric Co.,32604.0,certain,dismissal link and name match agree,32604,32604
+4367,Weatherford International plc,1603923.0,uncertain,name match only,,1603923
+4383,Atmos Energy Corporation,731802.0,certain,dismissal link and name match agree,731802,731802
+4418,"Enzo Biochem, Inc.",,none,no CIK found,,
+4423,Equifax Inc.,33185.0,certain,dismissal link and name match agree,33185,33185
+4430,EQT Corporation,33213.0,certain,dismissal link and name match agree,33213,33213
+4462,NewMarket Corporation,1282637.0,uncertain,name match only,,1282637
+4497,DMC Global Inc.,34067.0,certain,dismissal link and name match agree,34067,34067
+4498,"Insteel Industries, Inc.",764401.0,uncertain,name match only,,764401
+4503,Exxon Mobil Corporation,34088.0,uncertain,dismissal link only (no current SEC name match),34088,
+4510,FMC Corporation,37785.0,certain,dismissal link and name match agree,37785,37785
+4517,"NextEra Energy, Inc.",37634.0,uncertain,sources disagree,37634,753308
+4598,FedEx Corporation,1048911.0,uncertain,name match only,,1048911
+4601,Federal National Mortgage Association,,none,no CIK found,,
+4605,Federal Realty Investment Trust,34903.0,uncertain,name match only,,34903
+4608,Federal Signal Corporation,277509.0,certain,dismissal link and name match agree,277509,277509
+4611,"Macy's, Inc.",794367.0,certain,dismissal link and name match agree,794367,794367
+4640,Fifth Third Bancorp,35527.0,uncertain,name match only,,35527
+4674,Regions Financial Corporation,1281761.0,uncertain,name match only,,1281761
+4685,Trustmark Corporation,36146.0,uncertain,name match only,,36146
+4723,U.S. Bancorp,,none,no CIK found,,
+4737,First Horizon Corporation,36966.0,uncertain,name match only,,36966
+4809,"Flowers Foods, Inc.",1128928.0,certain,dismissal link and name match agree,1128928,1128928
+4818,Fluor Corporation,1124198.0,certain,dismissal link and name match agree,1124198,1124198
+4839,Ford Motor Company,37996.0,certain,dismissal link and name match agree,37996,37996
+4881,"Franklin Electric Co., Inc.",38725.0,certain,dismissal link and name match agree,38725,38725
+4885,"Franklin Resources, Inc.",,none,no CIK found,,
+4926,H.B. Fuller Company,39368.0,uncertain,dismissal link only (no current SEC name match),39368,
+4941,GATX Corporation,40211.0,certain,dismissal link and name match agree,40211,40211
+4973,Arthur J. Gallagher & Co.,354190.0,uncertain,name match only,,354190
+4988,TEGNA Inc.,39899.0,uncertain,dismissal link only (no current SEC name match),39899,
+4990,"The Gap, Inc.",39911.0,certain,dismissal link and name match agree,39911,39911
+5018,"Aerojet Rocketdyne Holdings, Inc.",40888.0,uncertain,dismissal link only (no current SEC name match),40888,
+5046,General Dynamics Corporation,40533.0,certain,dismissal link and name match agree,40533,40533
+5047,General Electric Company,40545.0,certain,dismissal link and name match agree,40545,40545
+5071,"General Mills, Inc.",40704.0,certain,dismissal link and name match agree,40704,40704
+5072,Ally Financial Inc.,40729.0,uncertain,name match only,,40729
+5073,General Motors Company,1467858.0,certain,dismissal link and name match agree,1467858,1467858
+5087,"SPX Technologies, Inc.",88205.0,certain,dismissal link and name match agree,88205,88205
+5109,Genesco Inc.,18498.0,certain,dismissal link and name match agree,18498,18498
+5116,Gentex Corporation,355811.0,certain,dismissal link and name match agree,355811,355811
+5125,Genuine Parts Company,40987.0,certain,dismissal link and name match agree,40987,40987
+5149,Getty Realty Corp.,1052752.0,uncertain,name match only,,1052752
+5179,Glatfelter Corporation,41719.0,uncertain,dismissal link only (no current SEC name match),41719,
+5234,The Goodyear Tire & Rubber Company,42582.0,certain,dismissal link and name match agree,42582,42582
+5252,Graco Inc.,42888.0,certain,dismissal link and name match agree,42888,42888
+5256,"W.W. Grainger, Inc.",277135.0,certain,dismissal link and name match agree,277135,277135
+5338,"Greif, Inc.",43920.0,certain,dismissal link and name match agree,43920,43920
+5342,"MoneyGram International, Inc.",,none,no CIK found,,
+5439,Halliburton Company,45012.0,certain,dismissal link and name match agree,45012,45012
+5492,"L3Harris Technologies, Inc.",202058.0,certain,dismissal link and name match agree,202058,202058
+5496,Enviri Corporation,45876.0,uncertain,sources disagree,45876,2104052
+5518,"Hasbro, Inc.",46080.0,certain,dismissal link and name match agree,46080,46080
+5523,"Haverty Furniture Companies, Inc.",216085.0,uncertain,name match only,,216085
+5526,"Hawaiian Electric Industries, Inc.",354707.0,certain,dismissal link and name match agree,354707,354707
+5539,"Healthcare Services Group, Inc.",731012.0,certain,dismissal link and name match agree,731012,731012
+5543,Welltower Inc.,766704.0,uncertain,name match only,,766704
+5560,Hecla Mining Company,719413.0,certain,dismissal link and name match agree,719413,719413
+5568,The Kraft Heinz Company,1637459.0,certain,dismissal link and name match agree,1637459,1637459
+5572,Helen of Troy Limited,,none,no CIK found,,
+5581,"Helmerich & Payne, Inc.",46765.0,certain,dismissal link and name match agree,46765,46765
+5597,The Hershey Company,47111.0,certain,dismissal link and name match agree,47111,47111
+5600,"Hertz Global Holdings, Inc.",1657853.0,uncertain,"agree, but dismissal links list 2 CIKs",47129;1657853,1657853
+5606,HP Inc.,47217.0,certain,dismissal link and name match agree,47217,47217
+5608,Hexcel Corporation,717605.0,certain,dismissal link and name match agree,717605,717605
+5643,Hilton Worldwide Holdings Inc.,1585689.0,uncertain,name match only,,1585689
+5667,HF Sinclair Corporation,48039.0,uncertain,sources disagree,48039,1915657
+5680,"The Home Depot, Inc.",354950.0,certain,dismissal link and name match agree,354950,354950
+5690,HNI Corporation,48287.0,certain,dismissal link and name match agree,48287,48287
+5709,Hormel Foods Corporation,48465.0,certain,dismissal link and name match agree,48465,48465
+5742,"CenterPoint Energy, Inc.",1130310.0,certain,dismissal link and name match agree,1130310,1130310
+5750,"Hovnanian Enterprises, Inc.",357294.0,uncertain,name match only,,357294
+5764,Hubbell Incorporated,48898.0,uncertain,dismissal link only (no current SEC name match),48898,
+5783,"J.B. Hunt Transport Services, Inc.",728535.0,uncertain,dismissal link only (no current SEC name match),728535,
+5786,Huntington Bancshares Incorporated,,none,no CIK found,,
+5860,ITT Inc.,216228.0,certain,dismissal link and name match agree,216228,216228
+5862,Rayonier Inc.,52827.0,uncertain,name match only,,52827
+5870,"IDACORP, Inc.",49648.0,uncertain,sources disagree,49648,1057877
+5878,Illinois Tool Works Inc.,49826.0,certain,dismissal link and name match agree,49826,49826
+5959,Trane Technologies plc,1466258.0,uncertain,name match only,,1466258
+5968,Ryerson Holding Corporation,1481582.0,certain,dismissal link and name match agree,1481582,1481582
+5987,Griffon Corporation,50725.0,certain,dismissal link and name match agree,50725,50725
+6008,Intel Corporation,50863.0,certain,dismissal link and name match agree,50863,50863
+6034,"Interface, Inc.",715787.0,certain,dismissal link and name match agree,715787,715787
+6066,International Business Machines Corporation,51143.0,certain,dismissal link and name match agree,51143,51143
+6078,International Flavors & Fragrances Inc.,51253.0,certain,dismissal link and name match agree,51253,51253
+6100,"InterDigital, Inc.",1405495.0,uncertain,name match only,,1405495
+6104,International Paper Company,51434.0,certain,dismissal link and name match agree,51434,51434
+6136,"The Interpublic Group of Companies, Inc.",51644.0,uncertain,dismissal link only (no current SEC name match),51644,
+6158,Invacare Corporation,742112.0,uncertain,dismissal link only (no current SEC name match),742112,
+6216,Jacobs Solutions Inc.,52988.0,certain,dismissal link and name match agree,52988,52988
+6223,"EMCOR Group, Inc.",105634.0,certain,dismissal link and name match agree,105634,105634
+6266,Johnson & Johnson,200406.0,certain,dismissal link and name match agree,200406,200406
+6268,Johnson Controls International plc,833444.0,uncertain,name match only,,833444
+6304,KLA Corporation,319201.0,certain,dismissal link and name match agree,319201,319201
+6310,"Kinder Morgan, Inc.",1506307.0,certain,dismissal link and name match agree,1506307,1506307
+6326,Kaman Corporation,54381.0,uncertain,dismissal link only (no current SEC name match),54381,
+6335,Kansas City Southern,54480.0,uncertain,dismissal link only (no current SEC name match),54480,
+6338,"Evergy, Inc.",1711269.0,uncertain,"agree, but dismissal links list 2 CIKs",54476;1711269,1711269
+6375,Kellogg Company,55067.0,uncertain,dismissal link only (no current SEC name match),55067,
+6379,"Kelly Services, Inc.",55135.0,certain,dismissal link and name match agree,55135,55135
+6386,Kennametal Inc.,55242.0,certain,dismissal link and name match agree,55242,55242
+6435,Kimberly-Clark Corporation,55785.0,certain,dismissal link and name match agree,55785,55785
+6461,Kirby Corporation,56047.0,certain,dismissal link and name match agree,56047,56047
+6502,The Kroger Co.,56873.0,certain,dismissal link and name match agree,56873,56873
+6509,"Kulicke and Soffa Industries, Inc.",56978.0,certain,dismissal link and name match agree,56978,56978
+6528,"LSB Industries, Inc.",60714.0,certain,dismissal link and name match agree,60714,60714
+6543,La-Z-Boy Incorporated,57131.0,uncertain,dismissal link only (no current SEC name match),57131,
+6547,Spire Inc.,57183.0,uncertain,sources disagree,57183,1126956
+6565,Lam Research Corporation,707549.0,certain,dismissal link and name match agree,707549,707549
+6573,Lancaster Colony Corporation,57515.0,uncertain,dismissal link only (no current SEC name match),57515,
+6639,"Lee Enterprises, Incorporated",58361.0,uncertain,dismissal link only (no current SEC name match),58361,
+6649,"Leggett & Platt, Incorporated",58492.0,uncertain,dismissal link only (no current SEC name match),58492,
+6669,Lennar Corporation,920760.0,certain,dismissal link and name match agree,920760,920760
+6730,Eli Lilly and Company,59478.0,certain,dismissal link and name match agree,59478,59478
+6733,"Bath & Body Works, Inc.",701985.0,certain,dismissal link and name match agree,701985,701985
+6737,"Lincoln Electric Holdings, Inc.",59527.0,certain,dismissal link and name match agree,59527,59527
+6742,Lincoln National Corporation,59558.0,uncertain,name match only,,59558
+6774,Lockheed Martin Corporation,936468.0,certain,dismissal link and name match agree,936468,936468
+6781,Loews Corporation,60086.0,uncertain,name match only,,60086
+6788,Range Resources Corporation,315852.0,certain,dismissal link and name match agree,315852,315852
+6821,Louisiana-Pacific Corporation,60519.0,certain,dismissal link and name match agree,60519,60519
+6829,"Lowe's Companies, Inc.",60667.0,certain,dismissal link and name match agree,60667,60667
+6865,"M.D.C. Holdings, Inc.",773141.0,uncertain,dismissal link only (no current SEC name match),773141,
+6867,"MDU Resources Group, Inc.",67716.0,certain,dismissal link and name match agree,67716,67716
+6994,"The Manitowoc Company, Inc.",61986.0,certain,dismissal link and name match agree,61986,61986
+7017,Marathon Oil Corporation,101778.0,uncertain,dismissal link only (no current SEC name match),101778,
+7022,The Marcus Corporation,62234.0,certain,dismissal link and name match agree,62234,62234
+7063,"Host Hotels & Resorts, Inc.",1070750.0,uncertain,name match only,,1070750
+7065,"Marsh & McLennan Companies, Inc.",62709.0,uncertain,name match only,,62709
+7085,Masco Corporation,62996.0,certain,dismissal link and name match agree,62996,62996
+7116,"Mattel, Inc.",63276.0,certain,dismissal link and name match agree,63276,63276
+7146,"McCormick & Company, Incorporated",63754.0,uncertain,dismissal link only (no current SEC name match),63754,
+7154,McDonald's Corporation,63908.0,certain,dismissal link and name match agree,63908,63908
+7163,S&P Global Inc.,64040.0,certain,dismissal link and name match agree,64040,64040
+7171,McKesson Corporation,927653.0,certain,dismissal link and name match agree,927653,927653
+7228,Medtronic plc,1613103.0,uncertain,name match only,,1613103
+7241,CVS Health Corporation,64803.0,certain,dismissal link and name match agree,64803,64803
+7257,"Merck & Co., Inc.",310158.0,certain,dismissal link and name match agree,310158,310158
+7291,"Methode Electronics, Inc.",65270.0,certain,dismissal link and name match agree,65270,65270
+7343,"Micron Technology, Inc.",723125.0,certain,dismissal link and name match agree,723125,723125
+7366,Entergy Corporation,65984.0,uncertain,"agree, but dismissal links list 2 CIKs",7323;65984,65984
+7401,"MillerKnoll, Inc.",66382.0,certain,dismissal link and name match agree,66382,66382
+7420,MSA Safety Incorporated,66570.0,uncertain,dismissal link only (no current SEC name match),66570,
+7435,3M Company,66740.0,certain,dismissal link and name match agree,66740,66740
+7437,"ALLETE, Inc.",66756.0,uncertain,dismissal link only (no current SEC name match),66756,
+7486,Modine Manufacturing Company,67347.0,uncertain,dismissal link only (no current SEC name match),67347,
+7526,QuidelOrtho Corporation,353569.0,uncertain,sources disagree,353569,1906324
+7549,Moog Inc.,67887.0,certain,dismissal link and name match agree,67887,67887
+7585,"Motorola Solutions, Inc.",68505.0,certain,dismissal link and name match agree,68505,68505
+7620,Murphy Oil Corporation,717423.0,certain,dismissal link and name match agree,717423,717423
+7636,"Myers Industries, Inc.",69488.0,certain,dismissal link and name match agree,69488,69488
+7637,Viatris Inc.,1792044.0,certain,dismissal link and name match agree,1792044,1792044
+7647,Bank of America Corporation,70858.0,uncertain,name match only,,70858
+7648,NCR Corporation,70866.0,uncertain,dismissal link only (no current SEC name match),70866,
+7733,National Fuel Gas Company,70145.0,certain,dismissal link and name match agree,70145,70145
+7750,Tenet Healthcare Corporation,70318.0,certain,dismissal link and name match agree,70318,70318
+7799,"Nature's Sunshine Products, Inc.",275053.0,certain,dismissal link and name match agree,275053,275053
+7849,New Jersey Resources Corporation,356309.0,certain,dismissal link and name match agree,356309,356309
+7866,The New York Times Company,71691.0,certain,dismissal link and name match agree,71691,71691
+7875,Newell Brands Inc.,814453.0,certain,dismissal link and name match agree,814453,814453
+7881,Newmont Corporation,1164727.0,certain,dismissal link and name match agree,1164727,1164727
+7882,"Newpark Resources, Inc.",,none,no CIK found,,
+7906,"NIKE, Inc.",320187.0,certain,dismissal link and name match agree,320187,320187
+7921,Nordson Corporation,72331.0,certain,dismissal link and name match agree,72331,72331
+7922,"Nordstrom, Inc.",72333.0,uncertain,dismissal link only (no current SEC name match),72333,
+7923,Norfolk Southern Corporation,702165.0,certain,dismissal link and name match agree,702165,702165
+7938,"NACCO Industries, Inc.",789933.0,certain,dismissal link and name match agree,789933,789933
+7951,"Movado Group, Inc.",72573.0,uncertain,name match only,,72573
+7970,Eversource Energy,72741.0,uncertain,"agree, but dismissal links list 2 CIKs",23426;72741,72741
+7974,NiSource Inc.,1111711.0,certain,dismissal link and name match agree,1111711,1111711
+7977,Xcel Energy Inc.,72903.0,certain,dismissal link and name match agree,72903,72903
+7982,Northern Trust Corporation,73124.0,uncertain,name match only,,73124
+7985,Northrop Grumman Corporation,1133421.0,certain,dismissal link and name match agree,1133421,1133421
+7991,Terex Corporation,97216.0,certain,dismissal link and name match agree,97216,97216
+7993,Northwest Natural Holding Company,1733998.0,uncertain,name match only,,1733998
+8001,NorthWestern Corporation,73088.0,uncertain,dismissal link only (no current SEC name match),73088,
+8007,Wells Fargo & Company,72971.0,uncertain,name match only,,72971
+8030,Nucor Corporation,73309.0,certain,dismissal link and name match agree,73309,73309
+8068,Occidental Petroleum Corporation,797468.0,certain,dismissal link and name match agree,797468,797468
+8079,"Oceaneering International, Inc.",73756.0,certain,dismissal link and name match agree,73756,73756
+8092,Bristow Group Inc.,1525221.0,certain,dismissal link and name match agree,1525221,1525221
+8099,FirstEnergy Corp.,1031296.0,uncertain,"agree, but dismissal links list 2 CIKs",20947;1031296,1031296
+8113,OGE Energy Corp.,1021635.0,certain,dismissal link and name match agree,1021635,1021635
+8123,Olin Corporation,74303.0,certain,dismissal link and name match agree,74303,74303
+8151,"ONEOK, Inc.",1039684.0,certain,dismissal link and name match agree,1039684,1039684
+8199,Otter Tail Corporation,1466593.0,certain,dismissal link and name match agree,1466593,1466593
+8210,"Overseas Shipholding Group, Inc.",75208.0,uncertain,dismissal link only (no current SEC name match),75208,
+8213,"Owens & Minor, Inc.",75252.0,uncertain,dismissal link only (no current SEC name match),75252,
+8214,Owens Corning,1370946.0,certain,dismissal link and name match agree,1370946,1370946
+8215,"O-I Glass, Inc.",812074.0,certain,dismissal link and name match agree,812074,812074
+8219,"Oxford Industries, Inc.",75288.0,certain,dismissal link and name match agree,75288,75288
+8245,"The PNC Financial Services Group, Inc.",713676.0,uncertain,name match only,,713676
+8247,"PPG Industries, Inc.",79879.0,certain,dismissal link and name match agree,79879,79879
+8253,PACCAR Inc,75362.0,certain,dismissal link and name match agree,75362,75362
+8264,PG&E Corporation,1004980.0,uncertain,"agree, but dismissal links list 2 CIKs",75488;1004980,1004980
+8272,Sempra,1032208.0,certain,dismissal link and name match agree,1032208,1032208
+8348,Park Aerospace Corp.,76267.0,uncertain,name match only,,76267
+8358,Parker-Hannifin Corporation,76334.0,certain,dismissal link and name match agree,76334,76334
+8386,"Patrick Industries, Inc.",76605.0,certain,dismissal link and name match agree,76605,76605
+8402,"Paychex, Inc.",723531.0,certain,dismissal link and name match agree,723531,723531
+8431,"American Financial Group, Inc.",1042046.0,uncertain,name match only,,1042046
+8440,Ranger Oil Corporation,77159.0,uncertain,dismissal link only (no current SEC name match),77159,
+8455,PPL Corporation,922224.0,certain,dismissal link and name match agree,922224,922224
+8457,Pennsylvania Real Estate Investment Trust,,none,no CIK found,,
+8463,Pentair plc,77360.0,uncertain,name match only,,77360
+8479,"PepsiCo, Inc.",77476.0,certain,dismissal link and name match agree,77476,77476
+8512,"PDC Energy, Inc.",77877.0,uncertain,dismissal link only (no current SEC name match),77877,
+8530,Pfizer Inc.,78003.0,certain,dismissal link and name match agree,78003,78003
+8539,Exelon Corporation,1109357.0,uncertain,"agree, but dismissal links list 2 CIKs",9466;1109357,1109357
+8542,"Essential Utilities, Inc.",78128.0,certain,dismissal link and name match agree,78128,78128
+8543,"Altria Group, Inc.",764180.0,certain,dismissal link and name match agree,764180,764180
+8549,ConocoPhillips,1163165.0,certain,dismissal link and name match agree,1163165,1163165
+8551,PVH Corp.,78239.0,certain,dismissal link and name match agree,78239,78239
+8599,"Agilysys, Inc.",78749.0,certain,dismissal link and name match agree,78749,78749
+8605,Piper Sandler Companies,1230245.0,uncertain,name match only,,1230245
+8606,Pitney Bowes Inc.,78814.0,certain,dismissal link and name match agree,78814,78814
+8692,PotlatchDeltic Corporation,1338749.0,uncertain,dismissal link only (no current SEC name match),1338749,
+8699,"Powell Industries, Inc.",80420.0,certain,dismissal link and name match agree,80420,80420
+8762,The Procter & Gamble Company,80424.0,certain,dismissal link and name match agree,80424,80424
+8807,"PNM Resources, Inc.",1108426.0,uncertain,dismissal link only (no current SEC name match),1108426,
+8810,Public Service Enterprise Group Incorporated,788784.0,uncertain,dismissal link only (no current SEC name match),788784,
+8823,"PulteGroup, Inc.",822416.0,certain,dismissal link and name match agree,822416,822416
+8850,Quaker Chemical Corporation,81362.0,certain,dismissal link and name match agree,81362,81362
+8858,"NextGen Healthcare, Inc.",708818.0,uncertain,dismissal link only (no current SEC name match),708818,
+8867,Quantum Corporation,709283.0,certain,dismissal link and name match agree,709283,709283
+8898,"Raymond James Financial, Inc.",720005.0,uncertain,name match only,,720005
+8901,"RPC, Inc.",742278.0,uncertain,name match only,,742278
+8902,RPM International Inc.,110621.0,certain,dismissal link and name match agree,110621,110621
+9016,Regal Rexnord Corporation,82811.0,certain,dismissal link and name match agree,82811,82811
+9023,Regis Corporation,716643.0,certain,dismissal link and name match agree,716643,716643
+9063,"AutoNation, Inc.",350698.0,certain,dismissal link and name match agree,350698,350698
+9155,Rite Aid Corporation,84129.0,uncertain,dismissal link only (no current SEC name match),84129,
+9203,"Rockwell Automation, Inc.",1024478.0,certain,dismissal link and name match agree,1024478,1024478
+9216,Rogers Corporation,84748.0,certain,dismissal link and name match agree,84748,84748
+9225,"Rollins, Inc.",84839.0,uncertain,name match only,,84839
+9248,"Ross Stores, Inc.",745732.0,certain,dismissal link and name match agree,745732,745732
+9273,"Royal Gold, Inc.",85535.0,uncertain,name match only,,85535
+9299,"Ryder System, Inc.",85961.0,certain,dismissal link and name match agree,85961,85961
+9317,SEI Investments Company,350894.0,uncertain,name match only,,350894
+9324,SJW Group,766829.0,uncertain,dismissal link only (no current SEC name match),766829,
+9355,"Safeguard Scientifics, Inc.",86115.0,uncertain,name match only,,86115
+9465,Schlumberger Limited,,none,no CIK found,,
+9466,Scholastic Corporation,866729.0,certain,dismissal link and name match agree,866729,866729
+9551,"Digital Turbine, Inc.",317788.0,certain,dismissal link and name match agree,317788,317788
+9555,Sealed Air Corporation,1012100.0,uncertain,dismissal link only (no current SEC name match),1012100,
+9599,Semtech Corporation,88941.0,certain,dismissal link and name match agree,88941,88941
+9611,Service Corporation International,89089.0,certain,dismissal link and name match agree,89089,89089
+9664,Shenandoah Telecommunications Company,354963.0,uncertain,name match only,,354963
+9667,The Sherwin-Williams Company,89800.0,certain,dismissal link and name match agree,89800,89800
+9771,A. O. Smith Corporation,91142.0,uncertain,dismissal link only (no current SEC name match),91142,
+9777,The J. M. Smucker Company,91419.0,certain,dismissal link and name match agree,91419,91419
+9778,Snap-on Incorporated,91440.0,uncertain,dismissal link only (no current SEC name match),91440,
+9783,KeyCorp,91576.0,uncertain,name match only,,91576
+9815,Sonoco Products Company,91767.0,certain,dismissal link and name match agree,91767,91767
+9846,Edison International,827052.0,uncertain,"agree, but dismissal links list 2 CIKs",92103;827052,827052
+9849,American States Water Company,92116.0,uncertain,sources disagree,92116,1056903
+9850,The Southern Company,92122.0,certain,dismissal link and name match agree,92122,92122
+9882,Southwest Airlines Co.,92380.0,certain,dismissal link and name match agree,92380,92380
+9890,"Southwest Gas Holdings, Inc.",1692115.0,uncertain,name match only,,1692115
+9899,AT&T Inc.,732717.0,certain,dismissal link and name match agree,732717,732717
+9904,Southwestern Energy Company,7332.0,uncertain,dismissal link only (no current SEC name match),7332,
+9919,"The Shyft Group, Inc.",743238.0,uncertain,dismissal link only (no current SEC name match),743238,
+9969,STAAR Surgical Company,718937.0,certain,dismissal link and name match agree,718937,718937
+10000,"Standard Motor Products, Inc.",93389.0,certain,dismissal link and name match agree,93389,93389
+10008,Standex International Corporation,310354.0,certain,dismissal link and name match agree,310354,310354
+10016,"Stanley Black & Decker, Inc.",93556.0,certain,dismissal link and name match agree,93556,93556
+10035,State Street Corporation,93751.0,uncertain,name match only,,93751
+10056,Stepan Company,94049.0,uncertain,name match only,,94049
+10086,Stewart Information Services Corporation,94344.0,uncertain,name match only,,94344
+10096,Public Storage,1393311.0,uncertain,name match only,,1393311
+10115,Stryker Corporation,310764.0,certain,dismissal link and name match agree,310764,310764
+10121,Navient Corporation,2152623.0,uncertain,name match only,,2152623
+10124,"Sturm, Ruger & Company, Inc.",95029.0,certain,dismissal link and name match agree,95029,95029
+10195,"Superior Industries International, Inc.",95552.0,uncertain,dismissal link only (no current SEC name match),95552,
+10221,"SilverBow Resources, Inc.",351817.0,uncertain,dismissal link only (no current SEC name match),351817,
+10247,Sysco Corporation,96021.0,uncertain,sources disagree,96021,2134688
+10353,"Team, Inc.",318833.0,certain,dismissal link and name match agree,318833,318833
+10405,ATI Inc.,1018963.0,certain,dismissal link and name match agree,1018963,1018963
+10407,Teleflex Incorporated,96943.0,uncertain,dismissal link only (no current SEC name match),96943,
+10441,Tennant Company,97134.0,certain,dismissal link and name match agree,97134,97134
+10453,"Teradyne, Inc.",97210.0,certain,dismissal link and name match agree,97210,97210
+10499,Texas Instruments Incorporated,97476.0,uncertain,dismissal link only (no current SEC name match),97476,
+10519,Textron Inc.,217346.0,certain,dismissal link and name match agree,217346,217346
+10530,Thermo Fisher Scientific Inc.,97745.0,certain,dismissal link and name match agree,97745,97745
+10565,Tidewater Inc.,98222.0,certain,dismissal link and name match agree,98222,98222
+10567,Six Flags Entertainment Corporation,701374.0,uncertain,sources disagree,701374,1999001
+10581,The Timken Company,98362.0,certain,dismissal link and name match agree,98362,98362
+10614,Globe Life Inc.,320335.0,uncertain,name match only,,320335
+10618,The Toro Company,737758.0,certain,dismissal link and name match agree,737758,737758;1941131
+10735,"Trinity Industries, Inc.",99780.0,certain,dismissal link and name match agree,99780,99780
+10789,"Tyler Technologies, Inc.",860731.0,certain,dismissal link and name match agree,860731,860731
+10793,"Tyson Foods, Inc.",100493.0,certain,dismissal link and name match agree,100493,100493
+10795,"United Airlines Holdings, Inc.",100517.0,certain,dismissal link and name match agree,100517,100517
+10801,UGI Corporation,884614.0,certain,dismissal link and name match agree,884614,884614
+10839,"Unifi, Inc.",100726.0,certain,dismissal link and name match agree,100726,100726
+10840,UniFirst Corporation,717954.0,certain,dismissal link and name match agree,717954,717954
+10860,Ameren Corporation,1002910.0,uncertain,"agree, but dismissal links list 3 CIKs",18654;100826;1002910,1002910
+10867,Union Pacific Corporation,100885.0,certain,dismissal link and name match agree,100885,100885
+10877,Unit Corporation,798949.0,uncertain,dismissal link only (no current SEC name match),798949,
+10894,"UDR, Inc.",74208.0,uncertain,name match only,,74208
+10903,UnitedHealth Group Incorporated,,none,no CIK found,,
+10916,UMB Financial Corporation,101382.0,uncertain,name match only,,101382
+10920,"United Parcel Service, Inc.",1090727.0,certain,dismissal link and name match agree,1090727,1090727
+10983,RTX Corporation,101829.0,certain,dismissal link and name match agree,101829,101829
+10991,"Light & Wonder, Inc.",750004.0,certain,dismissal link and name match agree,750004,750004
+10999,Unitil Corporation,755001.0,certain,dismissal link and name match agree,755001,755001
+11012,Sensient Technologies Corporation,310142.0,certain,dismissal link and name match agree,310142,310142
+11032,"Universal Health Services, Inc.",352915.0,certain,dismissal link and name match agree,352915,352915
+11060,V.F. Corporation,103379.0,certain,dismissal link and name match agree,103379,103379
+11094,"Valmont Industries, Inc.",102729.0,certain,dismissal link and name match agree,102729,102729
+11124,Veeco Instruments Inc.,103145.0,certain,dismissal link and name match agree,103145,103145
+11191,"Vishay Intertechnology, Inc.",103730.0,certain,dismissal link and name match agree,103730,103730
+11220,Vornado Realty Trust,899689.0,uncertain,name match only,,899689
+11228,Vulcan Materials Company,1396009.0,certain,dismissal link and name match agree,1396009,1396009
+11234,WD-40 Company,105132.0,uncertain,name match only,,105132
+11259,Walmart Inc.,104169.0,certain,dismissal link and name match agree,104169,104169
+11264,"Walgreens Boots Alliance, Inc.",1618921.0,uncertain,dismissal link only (no current SEC name match),1618921,
+11301,Elme Communities,,none,no CIK found,,
+11304,Avista Corporation,104918.0,certain,dismissal link and name match agree,104918,104918
+11313,"Watsco, Inc.",105016.0,uncertain,name match only,,105016
+11376,"West Pharmaceutical Services, Inc.",105770.0,certain,dismissal link and name match agree,105770,105770
+11399,Western Digital Corporation,106040.0,certain,dismissal link and name match agree,106040,106040
+11456,Weyerhaeuser Company,106535.0,certain,dismissal link and name match agree,106535,106535
+11465,Whirlpool Corporation,106640.0,certain,dismissal link and name match agree,106640,106640
+11499,"John Wiley & Sons, Inc.",107140.0,certain,dismissal link and name match agree,107140,107140
+11506,"The Williams Companies, Inc.",107263.0,certain,dismissal link and name match agree,107263,107263
+11511,"Williams-Sonoma, Inc.",719955.0,certain,dismissal link and name match agree,719955,719955
+11537,"Winnebago Industries, Inc.",107687.0,certain,dismissal link and name match agree,107687,107687
+11550,"WEC Energy Group, Inc.",783325.0,certain,dismissal link and name match agree,783325,783325
+11554,Alliant Energy Corporation,352541.0,uncertain,"agree, but dismissal links list 2 CIKs",52485;352541,352541
+11566,"Wolverine World Wide, Inc.",110471.0,certain,dismissal link and name match agree,110471,110471
+11580,"Woodward, Inc.",108312.0,certain,dismissal link and name match agree,108312,108312
+11584,"Foot Locker, Inc.",850209.0,uncertain,dismissal link only (no current SEC name match),850209,
+11600,"Worthington Industries, Inc.",108516.0,uncertain,dismissal link only (no current SEC name match),108516,
+11636,Xerox Holdings Corporation,1770450.0,uncertain,name match only,,1770450
+11649,Yellow Corporation,716006.0,uncertain,dismissal link only (no current SEC name match),716006,
+11672,"The TJX Companies, Inc.",109198.0,certain,dismissal link and name match agree,109198,109198
+11687,"Zions Bancorporation, National Association",109380.0,uncertain,name match only,,109380
+11721,Oshkosh Corporation,775158.0,certain,dismissal link and name match agree,775158,775158
+11745,"Qualys, Inc.",1107843.0,uncertain,name match only,,1107843
+11756,"Alexander & Baldwin, Inc.",,none,no CIK found,,
+11770,Stifel Financial Corp.,720672.0,uncertain,name match only,,720672
+11781,Ovintiv Inc.,1792580.0,uncertain,name match only,,1792580
+11796,LCI Industries,763744.0,certain,dismissal link and name match agree,763744,763744
+11811,"Jack Henry & Associates, Inc.",779152.0,certain,dismissal link and name match agree,779152,779152
+11842,Associated Banc-Corp,7789.0,uncertain,name match only,,7789
+11854,"NMI Holdings, Inc.",1547903.0,uncertain,name match only,,1547903
+11856,Truist Financial Corporation,92230.0,uncertain,name match only,,92230
+11861,Valley National Bancorp,714310.0,uncertain,name match only,,714310
+11925,Noble Corporation Plc,1895262.0,uncertain,name match only,,1895262
+11944,Tuesday Morning Corporation,878726.0,uncertain,dismissal link only (no current SEC name match),878726,
+12123,"Big Lots, Inc.",768835.0,uncertain,dismissal link only (no current SEC name match),768835,
+12124,Morgan Stanley,895421.0,uncertain,name match only,,895421
+12140,"NNN REIT, Inc.",751364.0,uncertain,name match only,,751364
+12141,Microsoft Corporation,789019.0,certain,dismissal link and name match agree,789019,789019
+12142,Oracle Corporation,1341439.0,certain,dismissal link and name match agree,1341439,1341439
+12151,Coty Inc.,1024305.0,certain,dismissal link and name match agree,1024305,1024305
+12181,Repligen Corporation,730272.0,certain,dismissal link and name match agree,730272,730272
+12252,XOMA Corporation,791908.0,uncertain,dismissal link only (no current SEC name match),791908,
+12262,"Astec Industries, Inc.",792987.0,certain,dismissal link and name match agree,792987,792987
+12266,"Werner Enterprises, Inc.",793074.0,certain,dismissal link and name match agree,793074,793074
+12379,American Woodmark Corporation,794619.0,uncertain,dismissal link only (no current SEC name match),794619,
+12389,"Harley-Davidson, Inc.",793952.0,certain,dismissal link and name match agree,793952,793952
+12392,"SkyWest, Inc.",793733.0,certain,dismissal link and name match agree,793733,793733
+12395,"Toll Brothers, Inc.",794170.0,certain,dismissal link and name match agree,794170,794170
+12428,Portland General Electric Company,784977.0,certain,dismissal link and name match agree,784977,784977
+12433,"Meridian Bioscience, Inc.",794172.0,uncertain,dismissal link only (no current SEC name match),794172,
+12441,"Gartner, Inc.",749251.0,certain,dismissal link and name match agree,749251,749251
+12445,"Watts Water Technologies, Inc.",795403.0,certain,dismissal link and name match agree,795403,795403
+12471,World Kinect Corporation,789460.0,certain,dismissal link and name match agree,789460,789460
+12482,"Clearfield, Inc.",796505.0,certain,dismissal link and name match agree,796505,796505
+12485,"Altice USA, Inc.",,none,no CIK found,,
+12540,Adobe Inc.,796343.0,certain,dismissal link and name match agree,796343,796343
+12544,The St. Joe Company,745308.0,certain,dismissal link and name match agree,745308,745308
+12545,"Harte Hanks, Inc.",45919.0,certain,dismissal link and name match agree,45919,45919
+12589,Encompass Health Corporation,785161.0,certain,dismissal link and name match agree,785161,785161
+12603,"CNO Financial Group, Inc.",1224608.0,uncertain,name match only,,1224608
+12615,"M/I Homes, Inc.",799292.0,certain,dismissal link and name match agree,799292,799292
+12635,"Fiserv, Inc.",798354.0,certain,dismissal link and name match agree,798354,798354
+12689,KB Home,795266.0,certain,dismissal link and name match agree,795266,795266
+12726,Unum Group,5513.0,uncertain,name match only,,5513
+12756,Coca-Cola Europacific Partners PLC,1650107.0,uncertain,name match only,,1650107
+12785,Pilgrim's Pride Corporation,802481.0,certain,dismissal link and name match agree,802481,802481
+12825,J&J Snack Foods Corp.,785956.0,uncertain,name match only,,785956
+12915,"OraSure Technologies, Inc.",1116463.0,certain,dismissal link and name match agree,1116463,1116463
+12945,Plexus Corp.,785786.0,certain,dismissal link and name match agree,785786,785786
+13041,Synovus Financial Corp.,,none,no CIK found,,
+13071,"RadNet, Inc.",790526.0,certain,dismissal link and name match agree,790526,790526
+13092,Jack in the Box Inc.,807882.0,certain,dismissal link and name match agree,807882,807882
+13125,"Healthpeak Properties, Inc.",765880.0,uncertain,name match only,,765880
+13184,LadRx Corporation,799698.0,uncertain,dismissal link only (no current SEC name match),799698,
+13200,"Photronics, Inc.",810136.0,certain,dismissal link and name match agree,810136,810136
+13341,The Progressive Corporation,80661.0,uncertain,name match only,,80661
+13342,RLI Corp.,84246.0,uncertain,name match only,,84246
+13354,VOXX International Corporation,807707.0,uncertain,dismissal link only (no current SEC name match),807707,
+13381,"Destination XL Group, Inc.",813298.0,certain,dismissal link and name match agree,813298,813298
+13421,"Cadence Design Systems, Inc.",813672.0,certain,dismissal link and name match agree,813672,813672
+13480,"Ebix, Inc.",,none,no CIK found,,
+13498,Carnival Corporation & plc,,none,no CIK found,,
+13561,MBIA Inc.,814585.0,uncertain,name match only,,814585
+13562,Brandywine Realty Trust,790816.0,uncertain,name match only,,790816
+13570,The Middleby Corporation,769520.0,certain,dismissal link and name match agree,769520,769520
+13602,"America's Car-Mart, Inc.",799850.0,uncertain,dismissal link only (no current SEC name match),799850,
+13623,CONMED Corporation,816956.0,certain,dismissal link and name match agree,816956,816956
+13700,DENTSPLY SIRONA Inc.,818479.0,certain,dismissal link and name match agree,818479,818479
+13714,Paramount Global,813828.0,uncertain,dismissal link only (no current SEC name match),813828,
+13721,Zoetis Inc.,1555280.0,certain,dismissal link and name match agree,1555280,1555280
+13824,Fair Isaac Corporation,814547.0,certain,dismissal link and name match agree,814547,814547
+13861,"Tile Shop Holdings, Inc.",1552800.0,certain,dismissal link and name match agree,1552800,1552800
+13888,Mr. Cooper Group Inc.,,none,no CIK found,,
+13963,Vector Group Ltd.,,none,no CIK found,,
+13988,The Charles Schwab Corporation,,none,no CIK found,,
+14027,"Clean Harbors, Inc.",822818.0,uncertain,name match only,,822818
+14084,Albany International Corp.,819793.0,uncertain,dismissal link only (no current SEC name match),819793,
+14172,Fulton Financial Corporation,700564.0,uncertain,name match only,,700564
+14219,Cadence Bank,,none,no CIK found,,
+14225,Fastenal Company,815556.0,certain,dismissal link and name match agree,815556,815556
+14282,Amphenol Corporation,820313.0,certain,dismissal link and name match agree,820313,820313
+14309,"Inter Parfums, Inc.",,none,no CIK found,,
+14311,Polaris Inc.,931015.0,certain,dismissal link and name match agree,931015,931015
+14359,Pioneer Natural Resources Company,1038357.0,uncertain,dismissal link only (no current SEC name match),1038357,
+14370,ManpowerGroup Inc.,871763.0,certain,dismissal link and name match agree,871763,871763
+14418,MGM Resorts International,789570.0,certain,dismissal link and name match agree,789570,789570
+14477,"Waste Management, Inc.",823768.0,certain,dismissal link and name match agree,823768,823768
+14535,The E.W. Scripps Company,832428.0,certain,dismissal link and name match agree,832428,832428
+14561,Coherent Corp.,820318.0,certain,dismissal link and name match agree,820318,820318
+14563,Mercer International Inc.,1333274.0,certain,dismissal link and name match agree,1333274,1333274
+14590,Freeport-McMoRan Inc.,831259.0,certain,dismissal link and name match agree,831259,831259
+14603,"Avid Bioservices, Inc.",704562.0,uncertain,dismissal link only (no current SEC name match),704562,
+14624,The ODP Corporation,800240.0,uncertain,dismissal link only (no current SEC name match),800240,
+14790,Meritage Homes Corporation,833079.0,certain,dismissal link and name match agree,833079,833079
+14793,"Arch Resources, Inc.",1037676.0,uncertain,dismissal link only (no current SEC name match),1037676,
+14822,W. R. Berkley Corporation,,none,no CIK found,,
+14824,Cincinnati Financial Corporation,20286.0,uncertain,name match only,,20286
+14828,Old Republic International Corporation,74260.0,uncertain,name match only,,74260
+14891,"MGP Ingredients, Inc.",835011.0,uncertain,dismissal link only (no current SEC name match),835011,
+14898,3D Systems Corporation,910638.0,certain,dismissal link and name match agree,910638,910638
+14934,Devon Energy Corporation,1090012.0,certain,dismissal link and name match agree,1090012,1090012
+14954,Lindsay Corporation,836157.0,certain,dismissal link and name match agree,836157,836157
+14960,Laboratory Corporation of America Holdings,920148.0,uncertain,dismissal link only (no current SEC name match),920148,
+15060,Callon Petroleum Company,928022.0,uncertain,dismissal link only (no current SEC name match),928022,
+15111,RPT Realty,,none,no CIK found,,
+15142,iStar Inc.,,none,no CIK found,,
+15208,Federal Home Loan Mortgage Corporation,1026214.0,uncertain,name match only,,1026214
+15247,Valero Energy Corporation,1035002.0,certain,dismissal link and name match agree,1035002,1035002
+15267,IDEX Corporation,832101.0,certain,dismissal link and name match agree,832101,832101
+15414,Bio-Techne Corporation,842023.0,uncertain,dismissal link only (no current SEC name match),842023,
+15417,"Brown & Brown, Inc.",79282.0,uncertain,name match only,,79282
+15459,Tredegar Corporation,850429.0,certain,dismissal link and name match agree,850429,850429
+15520,Signet Jewelers Limited,,none,no CIK found,,
+15855,Gen Digital Inc.,849399.0,certain,dismissal link and name match agree,849399,849399
+16101,AbbVie Inc.,1551152.0,uncertain,name match only,,1551152
+16113,Artisan Partners Asset Management Inc.,1517302.0,uncertain,name match only,,1517302
+16188,Cognex Corporation,851205.0,certain,dismissal link and name match agree,851205,851205
+16269,"Enanta Pharmaceuticals, Inc.",1177648.0,uncertain,name match only,,1177648
+16384,"Voya Financial, Inc.",1535929.0,uncertain,name match only,,1535929
+16401,"Cirrus Logic, Inc.",772406.0,certain,dismissal link and name match agree,772406,772406
+16477,Lear Corporation,842162.0,certain,dismissal link and name match agree,842162,842162
+16478,"EOG Resources, Inc.",821189.0,certain,dismissal link and name match agree,821189,821189
+16486,Boise Cascade Company,1328581.0,certain,dismissal link and name match agree,1328581,1328581
+16549,"ServisFirst Bancshares, Inc.",1430723.0,uncertain,name match only,,1430723
+16597,Lattice Semiconductor Corporation,855658.0,certain,dismissal link and name match agree,855658,855658
+16653,Taylor Morrison Home Corporation,,none,no CIK found,,
+16705,Central Pacific Financial Corp.,701347.0,uncertain,name match only,,701347
+16710,Digi International Inc.,854775.0,certain,dismissal link and name match agree,854775,854775
+16721,Electronic Arts Inc.,712515.0,uncertain,dismissal link only (no current SEC name match),712515,
+16790,"Community Bank System, Inc.",,none,no CIK found,,
+16821,First BanCorp.,765207.0,uncertain,name match only,,765207;811589;1057706
+16832,"Glacier Bancorp, Inc.",868671.0,uncertain,name match only,,868671
+16889,Independent Bank Corp.,39311.0,uncertain,name match only,,39311;776901
+16890,Independent Bank Corporation,39311.0,uncertain,name match only,,39311;776901
+16981,OFG Bancorp,1030469.0,uncertain,name match only,,1030469
+17035,Mercury General Corporation,64996.0,uncertain,name match only,,64996
+17095,Old National Bancorp,707179.0,uncertain,name match only,,707179
+17115,"Selective Insurance Group, Inc.",230557.0,uncertain,name match only,,230557
+17120,SVB Financial Group,,none,no CIK found,,
+17132,WSFS Financial Corporation,828944.0,uncertain,name match only,,828944
+17150,Webster Financial Corporation,,none,no CIK found,,
+17184,Seacoast Banking Corporation of Florida,730708.0,uncertain,name match only,,730708
+17195,First Financial Bancorp.,708955.0,uncertain,name match only,,708955
+17199,"BioLife Solutions, Inc.",,none,no CIK found,,
+17228,Talos Energy Inc.,1724965.0,uncertain,name match only,,1724965
+17245,TrustCo Bank Corp NY,,none,no CIK found,,
+17252,"United Fire Group, Inc.",101199.0,uncertain,name match only,,101199
+17277,"NV5 Global, Inc.",,none,no CIK found,,
+17451,"Independent Bank Group, Inc.",39311.0,uncertain,name match only,,39311;776901
+17626,"Armada Hoffler Properties, Inc.",,none,no CIK found,,
+17769,"Hannon Armstrong Sustainable Infrastructure Capital, Inc.",,none,no CIK found,,
+17874,"T-Mobile US, Inc.",1283699.0,certain,dismissal link and name match agree,1283699,1283699
+17928,IQVIA Holdings Inc.,1478242.0,certain,dismissal link and name match agree,1478242,1478242
+17934,"Sprouts Farmers Market, Inc.",1575515.0,certain,dismissal link and name match agree,1575515,1575515
+18004,"Century Communities, Inc.",1576940.0,uncertain,name match only,,1576940
+18043,News Corporation,1564708.0,uncertain,name match only,,1564708
+18049,F.N.B. Corporation,,none,no CIK found,,
+18071,"Rexford Industrial Realty, Inc.",1571283.0,uncertain,name match only,,1571283
+18086,Mallinckrodt plc,,none,no CIK found,,
+18145,Physicians Realty Trust,,none,no CIK found,,
+18204,"ANI Pharmaceuticals, Inc.",1023024.0,certain,dismissal link and name match agree,1023024,1023024
+18241,First Commonwealth Financial Corporation,712537.0,uncertain,name match only,,712537
+18312,US Foods Holding Corp.,1665918.0,uncertain,name match only,,1665918
+18320,Fox Factory Holding Corp.,1424929.0,certain,dismissal link and name match agree,1424929,1424929
+18383,Brixmor Property Group Inc.,1581068.0,uncertain,name match only,,1581068
+18441,SiriusPoint Ltd.,1576018.0,uncertain,name match only,,1576018
+18465,Antero Resources Corporation,1433270.0,uncertain,name match only,,1433270
+18494,"Independence Realty Trust, Inc.",1466085.0,uncertain,name match only,,1466085
+18498,Murphy USA Inc.,1573516.0,uncertain,name match only,,1573516
+18564,"Applied Optoelectronics, Inc.",1158114.0,uncertain,name match only,,1158114
+18578,"RE/MAX Holdings, Inc.",,none,no CIK found,,
+18624,"Premier, Inc.",1577916.0,uncertain,dismissal link only (no current SEC name match),1577916,
+18629,"LGI Homes, Inc.",1580670.0,uncertain,name match only,,1580670
+18683,Science Applications International Corporation,1571123.0,certain,dismissal link and name match agree,1571123,1571123
+18699,PTC Inc.,857005.0,certain,dismissal link and name match agree,857005,857005
+18745,Essent Group Ltd.,1448893.0,uncertain,name match only,,1448893
+18792,"Gaming and Leisure Properties, Inc.",1575965.0,uncertain,name match only,,1575965
+18899,"Tandem Diabetes Care, Inc.",1438133.0,certain,dismissal link and name match agree,1438133,1438133
+18938,"Xencor, Inc.",1326732.0,uncertain,name match only,,1326732
+19000,"Marcus & Millichap, Inc.",1578732.0,uncertain,name match only,,1578732
+19094,NBT Bancorp Inc.,790359.0,uncertain,name match only,,790359
+19154,"Cara Therapeutics, Inc.",,none,no CIK found,,
+19274,"Inogen, Inc.",1294133.0,certain,dismissal link and name match agree,1294133,1294133
+19355,Simmons First National Corporation,90498.0,uncertain,name match only,,90498
+19398,Denny's Corporation,852772.0,uncertain,dismissal link only (no current SEC name match),852772,
+19402,"G-III Apparel Group, Ltd.",821002.0,uncertain,name match only,,821002
+19507,OUTFRONT Media Inc.,1579877.0,uncertain,name match only,,1579877
+19516,"Installed Building Products, Inc.",1580905.0,uncertain,name match only,,1580905
+19517,"ONE Gas, Inc.",1587732.0,uncertain,name match only,,1587732
+19518,Knowles Corporation,1587523.0,uncertain,name match only,,1587523
+19570,"S&T Bancorp, Inc.",719220.0,uncertain,name match only,,719220
+19574,"Gannett Co., Inc.",1579684.0,uncertain,dismissal link only (no current SEC name match),1579684,
+19582,"CareTrust REIT, Inc.",1590717.0,uncertain,name match only,,1590717
+19649,Sabre Corporation,1597033.0,certain,dismissal link and name match agree,1597033,1597033
+19713,Atlantic Union Bankshares Corporation,883948.0,uncertain,name match only,,883948
+19730,Paylocity Holding Corporation,1591698.0,uncertain,name match only,,1591698
+19784,"Eagle Pharmaceuticals, Inc.",,none,no CIK found,,
+19849,"A10 Networks, Inc.",1580808.0,certain,dismissal link and name match agree,1580808,1580808
+19858,Veritiv Corporation,1599489.0,uncertain,dismissal link only (no current SEC name match),1599489,
+19927,Moelis & Company,1596967.0,uncertain,name match only,,1596967
+19998,"Medpace Holdings, Inc.",1668397.0,uncertain,name match only,,1668397
+20011,TimkenSteel Corporation,1598428.0,uncertain,dismissal link only (no current SEC name match),1598428,
+20019,CVB Financial Corp.,354647.0,uncertain,name match only,,354647
+20020,Civeo Corporation,1590584.0,uncertain,name match only,,1590584
+20115,Phibro Animal Health Corporation,1069899.0,uncertain,name match only,,1069899
+20116,"Paycom Software, Inc.",1590955.0,uncertain,name match only,,1590955
+20126,"Advanced Drainage Systems, Inc.",1604028.0,certain,dismissal link and name match agree,1604028,1604028
+20185,The Scotts Miracle-Gro Company,825542.0,certain,dismissal link and name match agree,825542,825542
+20228,"Catalent, Inc.",,none,no CIK found,,
+20232,"Keysight Technologies, Inc.",1601046.0,uncertain,name match only,,1601046
+20235,NOW Inc.,1599617.0,uncertain,dismissal link only (no current SEC name match),1599617,
+20430,SLM Corporation,1032033.0,uncertain,name match only,,1032033
+20502,Rayonier Advanced Materials Inc.,1597672.0,uncertain,name match only,,1597672
+20548,Coterra Energy Inc.,858470.0,uncertain,dismissal link only (no current SEC name match),858470,
+20653,Denbury Inc.,945764.0,uncertain,dismissal link only (no current SEC name match),945764,
+20686,Synchrony Financial,1601712.0,uncertain,name match only,,1601712
+20748,"Arista Networks, Inc.",1596532.0,uncertain,name match only,,1596532
+20779,"Cisco Systems, Inc.",858877.0,certain,dismissal link and name match agree,858877,858877
+20791,"Blackstone Mortgage Trust, Inc.",1061630.0,uncertain,name match only,,1061630
+20823,"HealthEquity, Inc.",1428336.0,uncertain,name match only,,1428336
+20904,"Hologic, Inc.",859737.0,uncertain,dismissal link only (no current SEC name match),859737,
+20935,"Trupanion, Inc.",1371285.0,uncertain,name match only,,1371285
+21004,"Lantheus Holdings, Inc.",1521036.0,certain,dismissal link and name match agree,1521036,1521036
+21019,BrightSphere Investment Group Inc.,,none,no CIK found,,
+21124,"El Pollo Loco Holdings, Inc.",1606366.0,certain,dismissal link and name match agree,1606366,1606366
+21237,"TETRA Technologies, Inc.",844965.0,certain,dismissal link and name match agree,844965,844965
+21238,Vicor Corporation,751978.0,uncertain,name match only,,751978
+21352,"Avanos Medical, Inc.",1606498.0,uncertain,dismissal link only (no current SEC name match),1606498,
+21429,Granite Construction Incorporated,861459.0,uncertain,dismissal link only (no current SEC name match),861459,
+21431,California Resources Corporation,1609253.0,certain,dismissal link and name match agree,1609253,1609253
+21440,"Landstar System, Inc.",853816.0,certain,dismissal link and name match agree,853816,853816
+21503,Kemper Corporation,860748.0,uncertain,name match only,,860748
+21515,Univar Solutions Inc.,1494319.0,uncertain,dismissal link only (no current SEC name match),1494319,
+21542,"AAON, Inc.",824142.0,certain,dismissal link and name match agree,824142,824142
+21630,Store Capital LLC,,none,no CIK found,,
+21633,"Veritex Holdings, Inc.",,none,no CIK found,,
+21777,"Merit Medical Systems, Inc.",856982.0,uncertain,name match only,,856982
+21808,"Caesars Entertainment, Inc.",1590895.0,certain,dismissal link and name match agree,1590895,1590895
+21815,"Triumph Financial, Inc.",1539638.0,uncertain,name match only,,1539638
+21825,"Citizens Financial Group, Inc.",759944.0,uncertain,name match only,,759944
+21841,"Coherus BioSciences, Inc.",,none,no CIK found,,
+21898,"Boot Barn Holdings, Inc.",1610250.0,uncertain,name match only,,1610250
+22039,"Syneos Health, Inc.",1610950.0,uncertain,dismissal link only (no current SEC name match),1610950,
+22047,"Green Brick Partners, Inc.",1373670.0,uncertain,name match only,,1373670
+22082,The Joint Corp.,1612630.0,uncertain,name match only,,1612630
+22134,Axalta Coating Systems Ltd.,1616862.0,uncertain,name match only,,1616862
+22155,"Floor & Decor Holdings, Inc.",1507079.0,uncertain,name match only,,1507079
+22207,"TrueBlue, Inc.",768899.0,certain,dismissal link and name match agree,768899,768899
+22260,"HCA Healthcare, Inc.",860730.0,certain,dismissal link and name match agree,860730,860730
+22447,"Par Pacific Holdings, Inc.",821483.0,certain,dismissal link and name match agree,821483,821483
+22459,Urban Edge Properties,1611547.0,uncertain,name match only,,1611547
+22583,GMS Inc.,1600438.0,uncertain,dismissal link only (no current SEC name match),1600438,
+22632,"Lannett Company, Inc.",57725.0,uncertain,dismissal link only (no current SEC name match),57725,
+22638,ZoomInfo Technologies Inc.,1794515.0,uncertain,name match only,,1794515
+22653,Vista Outdoor Inc.,1616318.0,uncertain,dismissal link only (no current SEC name match),1616318,
+22672,Shake Shack Inc.,1620533.0,uncertain,name match only,,1620533
+22674,"Easterly Government Properties, Inc.",1622194.0,uncertain,name match only,,1622194
+22741,The Chemours Company,1627223.0,uncertain,name match only,,1627223
+22815,Trimble Inc.,864749.0,certain,dismissal link and name match agree,864749,864749
+22983,"Xenia Hotels & Resorts, Inc.",1616000.0,uncertain,name match only,,1616000
+23027,"Exponent, Inc.",851520.0,certain,dismissal link and name match agree,851520,851520
+23071,GoDaddy Inc.,1609711.0,certain,dismissal link and name match agree,1609711,1609711
+23077,Uniti Group Inc.,2020795.0,uncertain,name match only,,2020795
+23083,"Energizer Holdings, Inc.",1632790.0,certain,dismissal link and name match agree,1632790,1632790
+23084,"Benchmark Electronics, Inc.",863436.0,certain,dismissal link and name match agree,863436,863436
+23119,"SolarEdge Technologies, Inc.",1419612.0,certain,dismissal link and name match agree,1419612,1419612
+23147,National Storage Affiliates Trust,,none,no CIK found,,
+23195,Matrix Service Company,866273.0,certain,dismissal link and name match agree,866273,866273
+23208,"Barnes & Noble Education, Inc.",1634117.0,certain,dismissal link and name match agree,1634117,1634117
+23224,ESCO Technologies Inc.,866706.0,uncertain,name match only,,866706
+23225,"Cable One, Inc.",1632127.0,certain,dismissal link and name match agree,1632127,1632127
+23238,"Etsy, Inc.",1370637.0,certain,dismissal link and name match agree,1370637,1370637
+23245,TopBuild Corp.,1633931.0,uncertain,dismissal link only (no current SEC name match),1633931,
+23249,Lumentum Holdings Inc.,1633978.0,uncertain,name match only,,1633978
+23252,Ethan Allen Interiors Inc.,896156.0,uncertain,name match only,,896156
+23291,"BIOLASE, Inc.",811240.0,uncertain,dismissal link only (no current SEC name match),811240,
+23464,OptimizeRx Corporation,1448431.0,certain,dismissal link and name match agree,1448431,1448431
+23500,Cathay General Bancorp,861842.0,uncertain,name match only,,861842
+23546,Ceridian HCM Holding Inc.,,none,no CIK found,,
+23555,"Collegium Pharmaceutical, Inc.",1267565.0,certain,dismissal link and name match agree,1267565,1267565
+23556,Community Healthcare Trust Incorporated,,none,no CIK found,,
+23587,"Haynes International, Inc.",858655.0,uncertain,dismissal link only (no current SEC name match),858655,
+23714,"Community Health Systems, Inc.",1108109.0,certain,dismissal link and name match agree,1108109,1108109
+23809,"AutoZone, Inc.",866787.0,certain,dismissal link and name match agree,866787,866787
+23812,"Regeneron Pharmaceuticals, Inc.",872589.0,uncertain,name match only,,872589
+23843,Wingstop Inc.,1636222.0,uncertain,name match only,,1636222
+23977,"Apple Hospitality REIT, Inc.",1418121.0,uncertain,name match only,,1418121
+23978,United States Steel Corporation,1163302.0,uncertain,dismissal link only (no current SEC name match),1163302,
+23990,Glaukos Corporation,1192448.0,uncertain,name match only,,1192448
+23996,"Global Net Lease, Inc.",1526113.0,uncertain,name match only,,1526113
+24021,Haemonetics Corporation,313143.0,certain,dismissal link and name match agree,313143,313143
+24076,"Ollie's Bargain Outlet Holdings, Inc.",1639300.0,certain,dismissal link and name match agree,1639300,1639300
+24135,"Alarm.com Holdings, Inc.",1459200.0,uncertain,name match only,,1459200
+24157,"FirstCash Holdings, Inc.",840489.0,certain,dismissal link and name match agree,840489,840489
+24171,Designer Brands Inc.,1319947.0,certain,dismissal link and name match agree,1319947,1319947
+24197,"IDEXX Laboratories, Inc.",874716.0,certain,dismissal link and name match agree,874716,874716
+24216,The AES Corporation,874761.0,uncertain,dismissal link only (no current SEC name match),874761,
+24225,CorVel Corporation,874866.0,uncertain,name match only,,874866
+24232,Hancock Whitney Corporation,750577.0,uncertain,name match only,,750577
+24287,"Ambac Financial Group, Inc.",,none,no CIK found,,
+24291,"Dine Brands Global, Inc.",49754.0,uncertain,name match only,,49754
+24293,Kaiser Aluminum Corporation,811596.0,certain,dismissal link and name match agree,811596,811596
+24316,Monster Beverage Corporation,865752.0,uncertain,name match only,,865752
+24344,Vertex Pharmaceuticals Incorporated,875320.0,uncertain,dismissal link only (no current SEC name match),875320,
+24350,"Monro, Inc.",876427.0,certain,dismissal link and name match agree,876427,876427
+24352,Progress Software Corporation,876167.0,certain,dismissal link and name match agree,876167,876167
+24379,MGIC Investment Corporation,876437.0,uncertain,name match only,,876437
+24405,Zebra Technologies Corporation,877212.0,certain,dismissal link and name match agree,877212,877212
+24430,"EZCORP, Inc.",876523.0,certain,dismissal link and name match agree,876523,876523
+24440,ProAssurance Corporation,,none,no CIK found,,
+24468,Biogen Inc.,875045.0,certain,dismissal link and name match agree,875045,875045
+24481,Madison Square Garden Sports Corp.,1636519.0,uncertain,dismissal link only (no current SEC name match),1636519,
+24616,"PayPal Holdings, Inc.",1633917.0,uncertain,name match only,,1633917
+24617,"Old Dominion Freight Line, Inc.",878927.0,certain,dismissal link and name match agree,878927,878927
+24678,Horace Mann Educators Corporation,850141.0,uncertain,name match only,,850141
+24708,"ATN International, Inc.",879585.0,uncertain,name match only,,879585
+24720,Wabash National Corporation,879526.0,certain,dismissal link and name match agree,879526,879526
+24725,World Acceptance Corporation,108385.0,uncertain,name match only,,108385
+24731,Kimco Realty Corporation,879101.0,uncertain,name match only,,879101
+24750,"WisdomTree, Inc.",880631.0,uncertain,name match only,,880631
+24755,"John B. Sanfilippo & Son, Inc.",880117.0,uncertain,dismissal link only (no current SEC name match),880117,
+24782,Perrigo Company plc,1585364.0,uncertain,name match only,,1585364
+24783,"Tetra Tech, Inc.",831641.0,certain,dismissal link and name match agree,831641,831641
+24800,QUALCOMM Incorporated,804328.0,uncertain,dismissal link only (no current SEC name match),804328,
+24825,COPT Defense Properties,860546.0,uncertain,name match only,,860546
+24844,"Spok Holdings, Inc.",1289945.0,uncertain,name match only,,1289945
+24856,"Gilead Sciences, Inc.",882095.0,certain,dismissal link and name match agree,882095,882095
+24861,"Planet Fitness, Inc.",1637207.0,uncertain,name match only,,1637207
+24905,Sunrun Inc.,1469367.0,uncertain,name match only,,1469367
+24925,"Roper Technologies, Inc.",882835.0,certain,dismissal link and name match agree,882835,882835
+24975,"Synopsys, Inc.",883241.0,uncertain,name match only,,883241
+24978,Topgolf Callaway Brands Corp.,837465.0,uncertain,dismissal link only (no current SEC name match),837465,
+25030,"Virtus Investment Partners, Inc.",883237.0,uncertain,name match only,,883237
+25110,"ICU Medical, Inc.",883984.0,certain,dismissal link and name match agree,883984,883984
+25124,Linde plc,1707925.0,uncertain,name match only,,1707925
+25130,"Cornerstone Building Brands, Inc.",883902.0,uncertain,dismissal link only (no current SEC name match),883902,
+25166,Kopin Corporation,771266.0,uncertain,name match only,,771266
+25173,Renasant Corporation,715072.0,uncertain,name match only,,715072
+25180,AGCO Corporation,880266.0,certain,dismissal link and name match agree,880266,880266
+25234,"The Buckle, Inc.",885245.0,uncertain,name match only,,885245
+25274,Universal Display Corporation,1005284.0,uncertain,dismissal link only (no current SEC name match),1005284,
+25279,Boston Scientific Corporation,885725.0,certain,dismissal link and name match agree,885725,885725
+25283,Kohl's Corporation,885639.0,certain,dismissal link and name match agree,885639,885639
+25313,STERIS plc,1757898.0,uncertain,name match only,,1757898
+25318,"U.S. Physical Therapy, Inc.",885978.0,uncertain,name match only,,885978
+25331,Franklin Covey Co.,886206.0,uncertain,name match only,,886206
+25338,Bed Bath & Beyond Inc.,886158.0,uncertain,dismissal link only (no current SEC name match),886158,
+25340,"D.R. Horton, Inc.",882184.0,uncertain,dismissal link only (no current SEC name match),882184,
+25376,"Columbia Banking System, Inc.",887343.0,uncertain,name match only,,887343
+25389,Graphic Packaging Holding Company,1408075.0,certain,dismissal link and name match agree,1408075,1408075
+25424,"Hostess Brands, Inc.",1644406.0,uncertain,dismissal link only (no current SEC name match),1644406,
+25434,Starbucks Corporation,829224.0,certain,dismissal link and name match agree,829224,829224
+25509,"Superior Energy Services, Inc.",886835.0,uncertain,dismissal link only (no current SEC name match),886835,
+25536,Central Garden & Pet Company,887733.0,certain,dismissal link and name match agree,887733,887733
+25572,Encore Wire Corporation,,none,no CIK found,,
+25632,"Kennedy-Wilson Holdings, Inc.",,none,no CIK found,,
+25633,"Omega Healthcare Investors, Inc.",888491.0,uncertain,name match only,,888491
+25665,"LTC Properties, Inc.",887905.0,uncertain,name match only,,887905
+25737,The Cheesecake Factory Incorporated,,none,no CIK found,,
+25747,"Littelfuse, Inc.",889331.0,certain,dismissal link and name match agree,889331,889331
+25749,ASGN Incorporated,890564.0,uncertain,dismissal link only (no current SEC name match),890564,
+25870,Minerals Technologies Inc.,891014.0,certain,dismissal link and name match agree,891014,891014
+25880,"Patterson Companies, Inc.",891024.0,uncertain,dismissal link only (no current SEC name match),891024,
+25895,Radian Group Inc.,890926.0,uncertain,name match only,,890926
+25937,Ligand Pharmaceuticals Incorporated,,none,no CIK found,,
+25964,"Chart Industries, Inc.",892553.0,uncertain,dismissal link only (no current SEC name match),892553,
+26013,SM Energy Company,893538.0,certain,dismissal link and name match agree,893538,893538
+26016,"Universal Insurance Holdings, Inc.",891166.0,uncertain,name match only,,891166
+26061,"Match Group, Inc.",891103.0,certain,dismissal link and name match agree,891103,891103
+26069,Gulfport Energy Corporation,874499.0,certain,dismissal link and name match agree,874499,874499
+26146,REGENXBIO Inc.,1590877.0,uncertain,name match only,,1590877
+26147,"Penumbra, Inc.",1321732.0,uncertain,name match only,,1321732
+26156,Hewlett Packard Enterprise Company,1645590.0,certain,dismissal link and name match agree,1645590,1645590
+26270,"Stellar Bancorp, Inc.",,none,no CIK found,,
+26410,"Four Corners Property Trust, Inc.",1650132.0,uncertain,name match only,,1650132
+26590,Fortive Corporation,1659166.0,uncertain,name match only,,1659166
+26788,"Tabula Rasa HealthCare, Inc.",,none,no CIK found,,
+26839,"Phillips Edison & Company, Inc.",1476204.0,uncertain,name match only,,1476204
+26847,"Tactile Systems Technology, Inc.",1027838.0,certain,dismissal link and name match agree,1027838,1027838
+26864,Permian Resources Corporation,1658566.0,certain,dismissal link and name match agree,1658566,1658566
+27119,Ingevity Corporation,1653477.0,certain,dismissal link and name match agree,1653477,1653477
+27215,"F&G Annuities & Life, Inc.",1934850.0,uncertain,name match only,,1934850
+27333,Adient plc,1670541.0,uncertain,name match only,,1670541
+27373,Valvoline Inc.,1674910.0,uncertain,name match only,,1674910
+27393,Hilton Grand Vacations Inc.,1674168.0,uncertain,name match only,,1674168
+27394,Park Hotels & Resorts Inc.,1617406.0,uncertain,name match only,,1617406
+27576,The Simply Good Foods Company,1702744.0,uncertain,name match only,,1702744
+27638,Alcoa Corporation,1675149.0,uncertain,name match only,,1675149
+27652,"Kinsale Capital Group, Inc.",1669162.0,uncertain,name match only,,1669162
+27653,"YETI Holdings, Inc.",1670592.0,uncertain,name match only,,1670592
+27665,"First Hawaiian, Inc.",36377.0,uncertain,name match only,,36377
+27760,"Nautilus, Inc.",1078207.0,uncertain,dismissal link only (no current SEC name match),1078207,
+27780,SITE Centers Corp.,894315.0,uncertain,name match only,,894315
+27786,Chesapeake Energy Corporation,895126.0,uncertain,dismissal link only (no current SEC name match),895126,
+27794,"Wolfspeed, Inc.",895419.0,certain,dismissal link and name match agree,895419,895419
+27803,"Donnelley Financial Solutions, Inc.",1669811.0,uncertain,name match only,,1669811
+27810,LivaNova PLC,1639691.0,uncertain,name match only,,1639691
+27823,"Artivion, Inc.",784199.0,certain,dismissal link and name match agree,784199,784199
+27828,Universal Electronics Inc.,101984.0,uncertain,name match only,,101984
+27871,FB Financial Corporation,1649749.0,uncertain,name match only,,1649749
+27875,"Equity LifeStyle Properties, Inc.",895417.0,uncertain,name match only,,895417
+27907,"e.l.f. Beauty, Inc.",1600033.0,uncertain,name match only,,1600033
+27914,Humana Inc.,49071.0,uncertain,name match only,,49071
+27925,"Avid Technology, Inc.",896841.0,uncertain,dismissal link only (no current SEC name match),896841,
+27928,Intuit Inc.,896878.0,certain,dismissal link and name match agree,896878,896878
+27938,"Shoe Carnival, Inc.",895447.0,uncertain,dismissal link only (no current SEC name match),895447,
+27960,Alamo Group Inc.,897077.0,certain,dismissal link and name match agree,897077,897077
+27965,Microchip Technology Incorporated,827054.0,uncertain,dismissal link only (no current SEC name match),827054,
+27981,"Chico's FAS, Inc.",897429.0,uncertain,dismissal link only (no current SEC name match),897429,
+28012,"Fulgent Genetics, Inc.",1674930.0,uncertain,name match only,,1674930
+28034,Chubb Limited,,none,no CIK found,,
+28070,AdvanSix Inc.,1673985.0,uncertain,name match only,,1673985
+28118,"Fossil Group, Inc.",883569.0,uncertain,name match only,,883569
+28139,Sanmina Corporation,897723.0,certain,dismissal link and name match agree,897723,897723
+28176,"AptarGroup, Inc.",896622.0,certain,dismissal link and name match agree,896622,896622
+28180,"O'Reilly Automotive, Inc.",898173.0,uncertain,dismissal link only (no current SEC name match),898173,
+28191,Royal Caribbean Cruises Ltd.,884887.0,uncertain,name match only,,884887
+28192,Howmet Aerospace Inc.,4281.0,certain,dismissal link and name match agree,4281,4281
+28194,Avient Corporation,1122976.0,certain,dismissal link and name match agree,1122976,1122976
+28195,Jabil Inc.,898293.0,certain,dismissal link and name match agree,898293,898293
+28209,"Anika Therapeutics, Inc.",898437.0,certain,dismissal link and name match agree,898437,898437
+28216,"Reinsurance Group of America, Incorporated",,none,no CIK found,,
+28295,"Titan International, Inc.",899751.0,certain,dismissal link and name match agree,899751,899751
+28320,CDW Corporation,1402057.0,certain,dismissal link and name match agree,1402057,1402057
+28322,Healthcare Realty Trust Incorporated,,none,no CIK found,,
+28323,Acadia Realty Trust,899629.0,uncertain,name match only,,899629
+28338,Transocean Ltd.,1451505.0,uncertain,name match only,,1451505
+28340,"Tanger Factory Outlet Centers, Inc.",,none,no CIK found,,
+28347,"Flotek Industries, Inc.",928054.0,certain,dismissal link and name match agree,928054,928054
+28349,The Allstate Corporation,899051.0,uncertain,name match only,,899051
+28380,Orthofix Medical Inc.,884624.0,certain,dismissal link and name match agree,884624,884624
+28397,"Papa John's International, Inc.",901491.0,certain,dismissal link and name match agree,901491,901491
+28408,Gentherm Incorporated,903129.0,uncertain,dismissal link only (no current SEC name match),903129,
+28590,The Brink's Company,78890.0,certain,dismissal link and name match agree,78890,78890
+28629,Camden Property Trust,906345.0,uncertain,name match only,,906345
+28670,"Innovative Industrial Properties, Inc.",1677576.0,uncertain,name match only,,1677576
+28733,Equity Residential,,none,no CIK found,,
+28742,BorgWarner Inc.,908255.0,certain,dismissal link and name match agree,908255,908255
+28762,SpartanNash Company,877422.0,uncertain,dismissal link only (no current SEC name match),877422,
+28787,Performance Food Group Company,1618673.0,uncertain,name match only,,1618673
+28790,"Lamb Weston Holdings, Inc.",1679273.0,uncertain,name match only,,1679273
+28806,"Arrowhead Pharmaceuticals, Inc.",879407.0,certain,dismissal link and name match agree,879407,879407
+28866,"Pathward Financial, Inc.",907471.0,uncertain,name match only,,907471
+28877,Keurig Dr Pepper Inc.,1418135.0,certain,dismissal link and name match agree,1418135,1418135
+28930,"Marriott International, Inc.",1048286.0,certain,dismissal link and name match agree,1048286,1048286
+28940,Belden Inc.,913142.0,certain,dismissal link and name match agree,913142,913142
+29004,Varex Imaging Corporation,1681622.0,uncertain,name match only,,1681622
+29011,Boyd Gaming Corporation,906553.0,certain,dismissal link and name match agree,906553,906553
+29015,Deckers Outdoor Corporation,910521.0,certain,dismissal link and name match agree,910521,910521
+29052,LXP Industrial Trust,,none,no CIK found,,
+29082,"CBL & Associates Properties, Inc.",910612.0,uncertain,name match only,,910612
+29099,Regency Centers Corporation,910606.0,uncertain,name match only,,910606
+29108,"Patterson-UTI Energy, Inc.",889900.0,certain,dismissal link and name match agree,889900,889900
+29127,Incyte Corporation,879169.0,certain,dismissal link and name match agree,879169,879169
+29131,"Gibraltar Industries, Inc.",912562.0,certain,dismissal link and name match agree,912562,912562
+29133,"Itron, Inc.",780571.0,certain,dismissal link and name match agree,780571,780571
+29150,"Urban Outfitters, Inc.",912615.0,certain,dismissal link and name match agree,912615,912615
+29155,Cars.com Inc.,1683606.0,uncertain,name match only,,1683606
+29156,"UFP Industries, Inc.",912767.0,certain,dismissal link and name match agree,912767,912767
+29191,"Ichor Holdings, Ltd.",1652535.0,uncertain,name match only,,1652535
+29206,Forward Air Corporation,912728.0,certain,dismissal link and name match agree,912728,912728
+29241,Viavi Solutions Inc.,912093.0,certain,dismissal link and name match agree,912093,912093
+29282,"New York Community Bancorp, Inc.",,none,no CIK found,,
+29382,"Steven Madden, Ltd.",913241.0,certain,dismissal link and name match agree,913241,913241
+29389,"Simon Property Group, Inc.",1063761.0,uncertain,name match only,,1063761
+29392,Eastman Chemical Company,915389.0,certain,dismissal link and name match agree,915389,915389
+29517,"Medifast, Inc.",910329.0,certain,dismissal link and name match agree,910329,910329
+29524,NexTier Oilfield Solutions Inc.,1688476.0,uncertain,dismissal link only (no current SEC name match),1688476,
+29609,"The Hain Celestial Group, Inc.",910406.0,certain,dismissal link and name match agree,910406,910406
+29621,"Steel Connect, Inc.",914712.0,uncertain,dismissal link only (no current SEC name match),914712,
+29649,"Mid-America Apartment Communities, Inc.",912595.0,uncertain,name match only,,912595
+29705,"Daktronics, Inc.",915779.0,certain,dismissal link and name match agree,915779,915779
+29733,"Martin Marietta Materials, Inc.",916076.0,certain,dismissal link and name match agree,916076,916076
+29736,Tractor Supply Company,916365.0,certain,dismissal link and name match agree,916365,916365
+29751,Albemarle Corporation,915913.0,certain,dismissal link and name match agree,915913,915913
+29755,"Beazer Homes USA, Inc.",915840.0,uncertain,dismissal link only (no current SEC name match),915840,
+29804,Invesco Ltd.,914208.0,uncertain,name match only,,914208
+29830,WestRock Company,1732845.0,uncertain,dismissal link only (no current SEC name match),1732845,
+29868,The Macerich Company,912242.0,uncertain,name match only,,912242
+29870,"Olympic Steel, Inc.",917470.0,uncertain,dismissal link only (no current SEC name match),917470,
+29875,"AvalonBay Communities, Inc.",,none,no CIK found,,
+29901,"Copart, Inc.",900075.0,certain,dismissal link and name match agree,900075,900075
+29910,"ScanSource, Inc.",918965.0,uncertain,name match only,,918965
+29930,"Motorcar Parts of America, Inc.",918251.0,uncertain,name match only,,918251
+29984,"Prologis, Inc.",1045609.0,uncertain,name match only,,1045609
+30004,Invitation Homes Inc.,1687229.0,uncertain,name match only,,1687229
+30032,Eagle Materials Inc.,918646.0,certain,dismissal link and name match agree,918646,918646
+30059,"American Eagle Outfitters, Inc.",919012.0,certain,dismissal link and name match agree,919012,919012
+30098,Ingersoll Rand Inc.,1699150.0,uncertain,name match only,,1699150
+30137,Nektar Therapeutics,906709.0,uncertain,name match only,,906709
+30145,ProPetro Holding Corp.,1680247.0,certain,dismissal link and name match agree,1680247,1680247
+30222,Ameris Bancorp,351569.0,uncertain,name match only,,351569
+30259,"PENN Entertainment, Inc.",921738.0,certain,dismissal link and name match agree,921738,921738
+30260,"Simpson Manufacturing Co., Inc.",920371.0,certain,dismissal link and name match agree,920371,920371
+30284,Liberty Energy Inc.,1694028.0,uncertain,name match only,,1694028
+30293,"Essex Property Trust, Inc.",920522.0,uncertain,name match only,,920522
+30298,"Highwoods Properties, Inc.",921082.0,uncertain,name match only,,921082
+30384,"First Industrial Realty Trust, Inc.",921825.0,uncertain,name match only,,921825
+30397,"Warrior Met Coal, Inc.",1691303.0,uncertain,name match only,,1691303
+30443,Fresh Del Monte Produce Inc.,,none,no CIK found,,
+30463,"The Greenbrier Companies, Inc.",923120.0,uncertain,name match only,,923120
+30477,Matthews International Corporation,63296.0,uncertain,name match only,,63296
+30536,"The GEO Group, Inc.",923796.0,uncertain,name match only,,923796
+30576,"ADTRAN Holdings, Inc.",926282.0,certain,dismissal link and name match agree,926282,926282
+30612,"Amedisys, Inc.",896262.0,uncertain,dismissal link only (no current SEC name match),896262,
+30637,"Veris Residential, Inc.",,none,no CIK found,,
+30651,Darling Ingredients Inc.,916540.0,uncertain,name match only,,916540
+30662,Sirius XM Holdings Inc.,908937.0,certain,dismissal link and name match agree,908937,908937
+30671,Reliance Steel & Aluminum Co.,861884.0,uncertain,dismissal link only (no current SEC name match),861884,
+30822,Realty Income Corporation,726728.0,uncertain,name match only,,726728
+30847,Stratasys Ltd.,1517396.0,uncertain,name match only,,1517396
+30861,Knight-Swift Transportation Holdings Inc.,1492691.0,certain,dismissal link and name match agree,1492691,1492691
+30870,"Aspen Technology, Inc.",929940.0,uncertain,dismissal link only (no current SEC name match),929940,
+30923,TechnipFMC plc,1681459.0,uncertain,name match only,,1681459
+30990,Capital One Financial Corporation,927628.0,uncertain,name match only,,927628
+31109,Antero Midstream Corporation,1623925.0,uncertain,name match only,,1623925
+31251,KKR Real Estate Finance Trust Inc.,1631596.0,uncertain,name match only,,1631596
+31368,Hanmi Financial Corporation,1109242.0,uncertain,name match only,,1109242
+31453,"Insight Enterprises, Inc.",932696.0,certain,dismissal link and name match agree,932696,932696
+31460,"Upbound Group, Inc.",933036.0,certain,dismissal link and name match agree,933036,933036
+31477,"Azenta, Inc.",933974.0,certain,dismissal link and name match agree,933974,933974
+31494,"SMART Global Holdings, Inc.",,none,no CIK found,,
+31521,StoneX Group Inc.,913760.0,uncertain,name match only,,913760
+31564,"ACI Worldwide, Inc.",935036.0,certain,dismissal link and name match agree,935036,935036
+31587,"Dollar Tree, Inc.",935703.0,certain,dismissal link and name match agree,935703,935703
+31607,National Instruments Corporation,935494.0,uncertain,dismissal link only (no current SEC name match),935494,
+31673,"Cencora, Inc.",1140859.0,certain,dismissal link and name match agree,1140859,1140859
+31774,"Brighthouse Financial, Inc.",1685040.0,uncertain,name match only,,1685040
+31843,Harmonic Inc.,851310.0,certain,dismissal link and name match agree,851310,851310
+31846,"Darden Restaurants, Inc.",940944.0,certain,dismissal link and name match agree,940944,940944
+31887,ResMed Inc.,943819.0,certain,dismissal link and name match agree,943819,943819
+31954,"Agiliti, Inc.",,none,no CIK found,,
+31958,Safehold Inc.,1095651.0,uncertain,name match only,,1095651
+31994,Granite Point Mortgage Trust Inc.,1703644.0,uncertain,name match only,,1703644
+32106,Baker Hughes Company,1701605.0,uncertain,name match only,,1701605
+32372,CONSOL Energy Inc.,,none,no CIK found,,
+32541,"CarGurus, Inc.",1494259.0,certain,dismissal link and name match agree,1494259,1494259
+32574,"National Vision Holdings, Inc.",1710155.0,uncertain,name match only,,1710155
+32580,VICI Properties Inc.,1705696.0,uncertain,name match only,,1705696
+32751,Industrial Logistics Properties Trust,1717307.0,uncertain,name match only,,1717307
+32809,"Apollo Medical Holdings, Inc.",1083446.0,uncertain,dismissal link only (no current SEC name match),1083446,
+33133,"Arcus Biosciences, Inc.",1724521.0,uncertain,name match only,,1724521
+33152,"Dropbox, Inc.",1467623.0,uncertain,name match only,,1467623
+33243,"Wyndham Hotels & Resorts, Inc.",1722684.0,uncertain,name match only,,1722684
+33421,"Goosehead Insurance, Inc",1726978.0,uncertain,name match only,,1726978
+33684,"Essential Properties Realty Trust, Inc.",1728951.0,uncertain,name match only,,1728951
+33718,"BJ's Wholesale Club Holdings, Inc.",1531152.0,certain,dismissal link and name match agree,1531152,1531152
+33750,"IAA, Inc.",,none,no CIK found,,
+33766,"Arlo Technologies, Inc.",1736946.0,uncertain,name match only,,1736946
+33767,"Sonos, Inc.",1314727.0,uncertain,name match only,,1314727
+33809,Cushman & Wakefield plc,1628369.0,uncertain,name match only,,1628369
+33951,"Frontdoor, Inc.",1727263.0,uncertain,name match only,,1727263
+34010,"Comstock Resources, Inc.",23194.0,uncertain,name match only,,23194
+34048,Livent Corporation,,none,no CIK found,,
+34051,Garrett Motion Inc.,1735707.0,uncertain,name match only,,1735707
+34053,"Resideo Technologies, Inc.",1740332.0,certain,dismissal link and name match agree,1740332,1740332
+34055,"KLX Energy Services Holdings, Inc.",1738827.0,certain,dismissal link and name match agree,1738827,1738827
+34300,Verra Mobility Corporation,1682745.0,uncertain,name match only,,1682745
+34337,Equitrans Midstream Corporation,,none,no CIK found,,
+34410,"Moderna, Inc.",1682852.0,uncertain,name match only,,1682852
+34443,Dow Inc.,1751788.0,uncertain,name match only,,1751788
+34562,Organogenesis Holdings Inc.,1661181.0,uncertain,name match only,,1661181
+34636,Fox Corporation,1754301.0,uncertain,name match only,,1754301
+34854,"Shockwave Medical, Inc.",,none,no CIK found,,
+34953,"Palomar Holdings, Inc.",1761312.0,uncertain,name match only,,1761312
+35035,"Kontoor Brands, Inc.",1760965.0,uncertain,name match only,,1760965
+35168,"Corteva, Inc.",1755672.0,uncertain,name match only,,1755672
+35447,"Dynatrace, Inc.",1773383.0,uncertain,name match only,,1773383
+35497,Envista Holdings Corporation,1757073.0,uncertain,name match only,,1757073
+35543,"Option Care Health, Inc.",1014739.0,uncertain,name match only,,1014739
+35614,Cerence Inc.,1768267.0,uncertain,name match only,,1768267
+35642,"The Pennant Group, Inc.",1766400.0,uncertain,name match only,,1766400
+35684,"BellRing Brands, Inc.",1772016.0,uncertain,name match only,,1772016
+35708,"Progyny, Inc.",1551306.0,uncertain,name match only,,1551306
+35794,SiTime Corporation,1451809.0,uncertain,name match only,,1451809
+35852,AdaptHealth Corp.,1725255.0,uncertain,name match only,,1725255
+35978,Arconic Corporation,,none,no CIK found,,
+36051,"Schrödinger, Inc.",,none,no CIK found,,
+36190,Otis Worldwide Corporation,1781335.0,uncertain,name match only,,1781335
+36191,Carrier Global Corporation,1783180.0,uncertain,name match only,,1783180
+36203,Vontier Corporation,1786842.0,uncertain,name match only,,1786842
+36234,"SelectQuote, Inc.",1794783.0,uncertain,name match only,,1794783
+36236,"Inari Medical, Inc.",,none,no CIK found,,
+36679,"iTeos Therapeutics, Inc.",,none,no CIK found,,
+36847,"Harmony Biosciences Holdings, Inc.",1802665.0,uncertain,name match only,,1802665
+37054,"Academy Sports and Outdoors, Inc.",1817358.0,uncertain,name match only,,1817358
+37090,"Corsair Gaming, Inc.",1743759.0,uncertain,name match only,,1743759
+37130,"Thryv Holdings, Inc.",1556739.0,uncertain,name match only,,1556739
+37284,"Leslie's, Inc.",1821806.0,uncertain,name match only,,1821806
+37309,"Allegro MicroSystems, Inc.",866291.0,uncertain,name match only,,866291
+37338,Sotera Health Company,1822479.0,uncertain,name match only,,1822479
+37382,Concentrix Corporation,1803599.0,uncertain,name match only,,1803599
+37407,MP Materials Corp.,1801368.0,uncertain,name match only,,1801368
+37414,"Certara, Inc.",1827090.0,uncertain,name match only,,1827090
+37445,"The Aaron's Company, Inc.",,none,no CIK found,,
+37460,"Airbnb, Inc.",1559720.0,uncertain,name match only,,1559720
+37489,Apartment Income REIT Corp.,,none,no CIK found,,
+38038,"Sun Country Airlines Holdings, Inc.",,none,no CIK found,,
+38125,"Hayward Holdings, Inc.",1834622.0,uncertain,name match only,,1834622
+38412,"DoubleVerify Holdings, Inc.",,none,no CIK found,,
+38594,"Privia Health Group, Inc.",1759655.0,uncertain,name match only,,1759655
+38821,Organon & Co.,1821825.0,uncertain,name match only,,1821825
+38927,"Doximity, Inc.",1516513.0,uncertain,name match only,,1516513
+38936,"Mister Car Wash, Inc.",,none,no CIK found,,
+39041,"DT Midstream, Inc.",1842022.0,uncertain,name match only,,1842022
+39103,Payoneer Global Inc.,1845815.0,uncertain,name match only,,1845815
+39182,"N-able, Inc.",1834488.0,uncertain,name match only,,1834488
+39246,"Cytek Biosciences, Inc.",1831915.0,uncertain,name match only,,1831915
+39310,Victoria's Secret & Co.,1856437.0,uncertain,name match only,,1856437
+39319,"GXO Logistics, Inc.",1852244.0,uncertain,name match only,,1852244
+39561,Jackson Financial Inc.,1822993.0,uncertain,name match only,,1822993
+39651,Sylvamo Corporation,1856485.0,uncertain,name match only,,1856485
+39787,"Consensus Cloud Solutions, Inc.",1866633.0,uncertain,name match only,,1866633
+39963,"Kyndryl Holdings, Inc.",1867072.0,uncertain,name match only,,1867072
+40248,Orion Office REIT Inc.,,none,no CIK found,,
+40417,Douglas Elliman Inc.,1878897.0,uncertain,name match only,,1878897
+40614,Constellation Energy Corporation,1868275.0,uncertain,name match only,,1868275
+40758,ZimVie Inc.,,none,no CIK found,,
+41050,Embecta Corp.,1872789.0,uncertain,name match only,,1872789
+41059,ESAB Corporation,1877322.0,uncertain,name match only,,1877322
+41366,"Enhabit, Inc.",,none,no CIK found,,
+60900,DISH Network Corporation,1001082.0,uncertain,dismissal link only (no current SEC name match),1001082,
+60902,"Hawaiian Holdings, Inc.",1172222.0,uncertain,dismissal link only (no current SEC name match),1172222,
+60914,"Life Storage, Inc.",,none,no CIK found,,
+60923,"Dave & Buster's Entertainment, Inc.",1525769.0,certain,dismissal link and name match agree,1525769,1525769
+60979,Westinghouse Air Brake Technologies Corporation,943452.0,certain,dismissal link and name match agree,943452,943452
+61129,"Redwood Trust, Inc.",930236.0,uncertain,name match only,,930236
+61153,GrafTech International Ltd.,931148.0,certain,dismissal link and name match agree,931148,931148
+61155,"Atlas Air Worldwide Holdings, Inc.",941552.0,uncertain,dismissal link only (no current SEC name match),941552;1135185,
+61163,"Sunstone Hotel Investors, Inc.",1295810.0,uncertain,name match only,,1295810
+61181,Integra LifeSciences Holdings Corporation,917520.0,certain,dismissal link and name match agree,917520,917520
+61188,Service Properties Trust,945394.0,uncertain,name match only,,945394
+61302,Arch Capital Group Ltd.,947484.0,uncertain,name match only,,947484
+61321,"Smith Micro Software, Inc.",948708.0,uncertain,name match only,,948708
+61325,"Pediatrix Medical Group, Inc.",893949.0,certain,dismissal link and name match agree,893949,893949
+61356,Novanta Inc.,1076930.0,uncertain,name match only,,1076930
+61380,Erie Indemnity Company,922621.0,uncertain,name match only,,922621
+61388,"Everest Group, Ltd.",1095073.0,uncertain,name match only,,1095073
+61399,"Myriad Genetics, Inc.",899923.0,certain,dismissal link and name match agree,899923,899923
+61406,RenaissanceRe Holdings Ltd.,913144.0,uncertain,name match only,,913144
+61408,"The Hanover Insurance Group, Inc.",944695.0,uncertain,name match only,,944695
+61409,"Diamond Offshore Drilling, Inc.",949039.0,uncertain,dismissal link only (no current SEC name match),949039,
+61420,Pool Corporation,945841.0,certain,dismissal link and name match agree,945841,945841
+61483,DaVita Inc.,927066.0,certain,dismissal link and name match agree,927066,927066
+61487,Banner Corporation,946673.0,uncertain,name match only,,946673
+61494,"Henry Schein, Inc.",1000228.0,uncertain,name match only,,1000228
+61519,"Mativ Holdings, Inc.",1000623.0,certain,dismissal link and name match agree,1000623,1000623
+61562,"Advanced Energy Industries, Inc.",927003.0,certain,dismissal link and name match agree,927003,927003
+61567,The Estée Lauder Companies Inc.,1001250.0,uncertain,dismissal link only (no current SEC name match),1001250,
+61574,Waters Corporation,1000697.0,certain,dismissal link and name match agree,1000697,1000697
+61581,"The Boston Beer Company, Inc.",949870.0,certain,dismissal link and name match agree,949870,949870
+61587,"Intevac, Inc.",1001902.0,uncertain,dismissal link only (no current SEC name match),1001902,
+61591,"NetApp, Inc.",1002047.0,certain,dismissal link and name match agree,1002047,1002047
+61732,"MSC Industrial Direct Co., Inc.",1003078.0,certain,dismissal link and name match agree,1003078,1003078
+61739,"The Hartford Financial Services Group, Inc.",,none,no CIK found,,
+61759,Core Laboratories Inc.,1958086.0,uncertain,name match only,,1958086
+62266,"CSG Systems International, Inc.",1005757.0,uncertain,dismissal link only (no current SEC name match),1005757,
+62374,Iron Mountain Incorporated,,none,no CIK found,,
+62378,"Hub Group, Inc.",940942.0,uncertain,name match only,,940942
+62516,Century Aluminum Company,949157.0,certain,dismissal link and name match agree,949157,949157
+62689,"The Travelers Companies, Inc.",86312.0,uncertain,name match only,,86312
+62745,"JAKKS Pacific, Inc.",1009829.0,certain,dismissal link and name match agree,1009829,1009829
+62823,"FTI Consulting, Inc.",887936.0,certain,dismissal link and name match agree,887936,887936
+62897,Tupperware Brands Corporation,1008654.0,uncertain,dismissal link only (no current SEC name match),1008654,
+62921,"Neurocrine Biosciences, Inc.",914475.0,certain,dismissal link and name match agree,914475,914475
+62965,"SS&C Technologies Holdings, Inc.",1402436.0,uncertain,name match only,,1402436
+62979,"Southside Bancshares, Inc.",705432.0,uncertain,name match only,,705432
+63080,"ANSYS, Inc.",1013462.0,uncertain,dismissal link only (no current SEC name match),1013462,
+63135,"Dime Community Bancshares, Inc.",,none,no CIK found,,
+63138,"GlassBridge Enterprises, Inc.",,none,no CIK found,,
+63172,FactSet Research Systems Inc.,1013237.0,certain,dismissal link and name match agree,1013237,1013237
+63338,"Strategic Education, Inc.",1013934.0,certain,dismissal link and name match agree,1013934,1013934
+63417,"TTEC Holdings, Inc.",1013880.0,uncertain,name match only,,1013880
+63422,Lamar Advertising Company,1090425.0,uncertain,name match only,,1090425
+63447,"Guess?, Inc.",912463.0,uncertain,dismissal link only (no current SEC name match),912463,
+63454,"Aware, Inc.",1015739.0,certain,dismissal link and name match agree,1015739,1015739
+63527,"Stericycle, Inc.",861878.0,uncertain,dismissal link only (no current SEC name match),861878,
+63643,Abercrombie & Fitch Co.,1018840.0,certain,dismissal link and name match agree,1018840,1018840
+63645,Endo International plc,,none,no CIK found,,
+63650,"Spectrum Pharmaceuticals, Inc.",831547.0,uncertain,dismissal link only (no current SEC name match),831547,
+63739,"BJ's Restaurants, Inc.",1013488.0,certain,dismissal link and name match agree,1013488,1013488
+63763,"Hibbett, Inc.",1017480.0,uncertain,dismissal link only (no current SEC name match),1017480,
+63781,Wintrust Financial Corporation,1015328.0,uncertain,name match only,,1015328
+63847,"Penske Automotive Group, Inc.",1019849.0,uncertain,name match only,,1019849
+63863,"USANA Health Sciences, Inc.",896264.0,certain,dismissal link and name match agree,896264,896264
+63876,"Triumph Group, Inc.",1021162.0,uncertain,dismissal link only (no current SEC name match),1021162,
+63892,NOV Inc.,1021860.0,certain,dismissal link and name match agree,1021860,1021860
+63927,"United Natural Foods, Inc.",1020859.0,certain,dismissal link and name match agree,1020859,1020859
+63986,ePlus inc.,1022408.0,certain,dismissal link and name match agree,1022408,1022408
+64028,"Nu Skin Enterprises, Inc.",1021561.0,certain,dismissal link and name match agree,1021561,1021561
+64030,"Steel Dynamics, Inc.",1022671.0,certain,dismissal link and name match agree,1022671,1022671
+64061,"Forrester Research, Inc.",1023313.0,uncertain,name match only,,1023313
+64088,"Viasat, Inc.",797721.0,certain,dismissal link and name match agree,797721,797721
+64166,Quest Diagnostics Incorporated,1022079.0,uncertain,dismissal link only (no current SEC name match),1022079,
+64175,"Lithia Motors, Inc.",1023128.0,certain,dismissal link and name match agree,1023128,1023128
+64223,"DXP Enterprises, Inc.",1020710.0,uncertain,name match only,,1020710
+64302,"Insperity, Inc.",1000753.0,uncertain,name match only,,1000753
+64306,Kilroy Realty Corporation,1025996.0,uncertain,name match only,,1025996
+64334,Vericel Corporation,887359.0,certain,dismissal link and name match agree,887359,887359
+64344,"Vail Resorts, Inc.",812011.0,uncertain,name match only,,812011
+64356,Ciena Corporation,936395.0,certain,dismissal link and name match agree,936395,936395
+64389,Silgan Holdings Inc.,849869.0,uncertain,name match only,,849869
+64410,"CarMax, Inc.",1170010.0,certain,dismissal link and name match agree,1170010,1170010
+64536,"Euronet Worldwide, Inc.",1029199.0,uncertain,name match only,,1029199
+64547,SouthState Corporation,,none,no CIK found,,
+64568,"Gulf Island Fabrication, Inc.",1031623.0,uncertain,dismissal link only (no current SEC name match),1031623,
+64630,"Take-Two Interactive Software, Inc.",946581.0,certain,dismissal link and name match agree,946581,946581
+64690,"Autoliv, Inc.",1034670.0,certain,dismissal link and name match agree,1034670,1034670
+64766,Rambus Inc.,917273.0,uncertain,name match only,,917273
+64794,"United Community Banks, Inc.",857855.0,uncertain,name match only,,857855
+64821,"Alexandria Real Estate Equities, Inc.",1035443.0,uncertain,name match only,,1035443
+64853,"Qorvo, Inc.",,none,no CIK found,,
+64891,Ralph Lauren Corporation,1037038.0,certain,dismissal link and name match agree,1037038,1037038
+64901,"Maximus, Inc.",1032220.0,certain,dismissal link and name match agree,1032220,1032220
+64925,"Boston Properties, Inc.",,none,no CIK found,,
+64929,"Simulations Plus, Inc.",1023459.0,uncertain,dismissal link only (no current SEC name match),1023459,
+64979,"Pacific Premier Bancorp, Inc.",,none,no CIK found,,
+64997,"Comfort Systems USA, Inc.",1035983.0,certain,dismissal link and name match agree,1035983,1035983
+65006,"Helix Energy Solutions Group, Inc.",866829.0,uncertain,dismissal link only (no current SEC name match),866829,
+65009,"Archrock, Inc.",1389050.0,certain,dismissal link and name match agree,1389050,1389050
+65011,Heska Corporation,1038133.0,uncertain,dismissal link only (no current SEC name match),1038133,
+65021,"8x8, Inc.",1023731.0,certain,dismissal link and name match agree,1023731,1023731
+65084,"CoreCivic, Inc.",1070985.0,uncertain,name match only,,1070985
+65106,Bank OZK,1569650.0,uncertain,name match only,,1569650
+65108,Jones Lang LaSalle Incorporated,,none,no CIK found,,
+65228,"Columbia Banking System, Inc.",887343.0,uncertain,name match only,,887343
+65275,Bright Horizons Family Solutions Inc.,1437578.0,certain,dismissal link and name match agree,1437578,1437578
+65290,SL Green Realty Corp.,1040971.0,uncertain,name match only,,1040971
+65343,"PriceSmart, Inc.",1041803.0,certain,dismissal link and name match agree,1041803,1041803
+65406,"PetMed Express, Inc.",1040130.0,uncertain,name match only,,1040130
+65417,"Yum! Brands, Inc.",1041061.0,certain,dismissal link and name match agree,1041061,1041061
+65421,"FARO Technologies, Inc.",917491.0,uncertain,dismissal link only (no current SEC name match),917491,
+65430,"The Children's Place, Inc.",1041859.0,certain,dismissal link and name match agree,1041859,1041859
+65552,"Identiv, Inc.",1036044.0,uncertain,dismissal link only (no current SEC name match),1036044,
+65556,"Annaly Capital Management, Inc.",1043219.0,uncertain,name match only,,1043219
+65607,"OSI Systems, Inc.",1039065.0,uncertain,name match only,,1039065
+65609,"C.H. Robinson Worldwide, Inc.",1043277.0,certain,dismissal link and name match agree,1043277,1043277
+65615,"Choice Hotels International, Inc.",1046311.0,uncertain,name match only,,1046311
+65640,Centerspace,798359.0,uncertain,name match only,,798359
+65671,"Dril-Quip, Inc.",1042893.0,uncertain,dismissal link only (no current SEC name match),1042893,
+65710,EPR Properties,1045450.0,uncertain,name match only,,1045450
+65718,"Group 1 Automotive, Inc.",1031203.0,certain,dismissal link and name match agree,1031203,1031203
+65772,Mettler-Toledo International Inc.,1037646.0,certain,dismissal link and name match agree,1037646,1037646
+65831,"Sonic Automotive, Inc.",1043509.0,certain,dismissal link and name match agree,1043509,1043509
+65886,"Affiliated Managers Group, Inc.",1004434.0,uncertain,name match only,,1004434
+65896,Geospace Technologies Corporation,1001115.0,certain,dismissal link and name match agree,1001115,1001115
+65944,"Assertio Holdings, Inc.",1005201.0,uncertain,dismissal link only (no current SEC name match),1005201,
+66016,Ingredion Incorporated,1046257.0,uncertain,dismissal link only (no current SEC name match),1046257,
+66032,"Power Integrations, Inc.",833640.0,uncertain,name match only,,833640
+66065,"United Rentals, Inc.",1047166.0,uncertain,sources disagree,1047166,1067701
+66235,"Hope Bancorp, Inc.",1128361.0,uncertain,name match only,,1128361
+66285,Heritage Financial Corporation,1046025.0,uncertain,name match only,,1046025
+66368,"VeriSign, Inc.",1014473.0,certain,dismissal link and name match agree,1014473,1014473
+66379,Perdoceo Education Corporation,1046568.0,certain,dismissal link and name match agree,1046568,1046568
+66393,"Mercury Systems, Inc.",1049521.0,certain,dismissal link and name match agree,1049521,1049521
+66446,"Quanta Services, Inc.",1050915.0,certain,dismissal link and name match agree,1050915,1050915
+66586,"PC Connection, Inc.",1050377.0,certain,dismissal link and name match agree,1050377,1050377
+66588,"Surmodics, Inc.",,none,no CIK found,,
+66686,OneSpan Inc.,1044777.0,certain,dismissal link and name match agree,1044777,1044777
+66731,"Federated Hermes, Inc.",1056288.0,uncertain,name match only,,1056288
+100243,Amcor plc,1748790.0,uncertain,name match only,,1748790
+104432,Norwegian Cruise Line Holdings Ltd.,1513761.0,uncertain,name match only,,1513761
+105365,American Tower Corporation,1053507.0,uncertain,name match only,,1053507
+105670,"Brookline Bancorp, Inc.",,none,no CIK found,,
+105936,Columbia Sportswear Company,1050797.0,uncertain,name match only,,1050797
+109183,Preferred Bank,1492165.0,uncertain,name match only,,1492165
+109826,"Manhattan Associates, Inc.",1056696.0,certain,dismissal link and name match agree,1056696,1056696
+110039,"Amkor Technology, Inc.",1047127.0,certain,dismissal link and name match agree,1047127,1047127
+110179,"Ventas, Inc.",740260.0,uncertain,name match only,,740260
+110566,Innospec Inc.,1054905.0,certain,dismissal link and name match agree,1054905,1054905
+110732,"Waste Connections, Inc.",1318220.0,uncertain,name match only,,1318220
+110760,"AXT, Inc.",1051627.0,certain,dismissal link and name match agree,1051627,1051627
+111103,"MarineMax, Inc.",1057060.0,uncertain,dismissal link only (no current SEC name match),1057060,
+111534,MicroStrategy Incorporated,,none,no CIK found,,
+111721,"Eagle Bancorp, Inc.",1050441.0,uncertain,name match only,,1050441
+111864,Cognizant Technology Solutions Corporation,1058290.0,certain,dismissal link and name match agree,1058290,1058290
+111873,RH,1528849.0,certain,dismissal link and name match agree,1528849,1528849
+112111,"CoStar Group, Inc.",1057352.0,uncertain,name match only,,1057352
+112168,"Republic Services, Inc.",1060391.0,certain,dismissal link and name match agree,1060391,1060391
+112968,"Mannatech, Incorporated",1056358.0,uncertain,dismissal link only (no current SEC name match),1056358,
+113490,Crown Castle Inc.,1051470.0,uncertain,name match only,,1051470
+114524,eBay Inc.,1065088.0,certain,dismissal link and name match agree,1065088,1065088
+114628,"The Goldman Sachs Group, Inc.",886982.0,uncertain,name match only,,886982
+115876,"Prosperity Bancshares, Inc.",1068851.0,uncertain,name match only,,1068851
+116504,Sleep Number Corporation,827187.0,uncertain,dismissal link only (no current SEC name match),827187,
+116772,"Avantax, Inc.",,none,no CIK found,,
+117036,"Golden Entertainment, Inc.",1071255.0,uncertain,dismissal link only (no current SEC name match),1071255,
+117260,Hersha Hospitality Trust,,none,no CIK found,,
+117768,NVIDIA Corporation,1045810.0,uncertain,name match only,,1045810
+117861,"American Axle & Manufacturing Holdings, Inc.",1062231.0,uncertain,dismissal link only (no current SEC name match),1062231,
+117902,"Audacy, Inc.",,none,no CIK found,,
+118042,"East West Bancorp, Inc.",1069157.0,uncertain,name match only,,1069157
+118122,Aptiv PLC,1521332.0,uncertain,name match only,,1521332
+118267,Korn Ferry,56679.0,certain,dismissal link and name match agree,56679,56679
+119275,"MKS Instruments, Inc.",1049502.0,uncertain,dismissal link only (no current SEC name match),1049502,
+119314,Booking Holdings Inc.,1075531.0,certain,dismissal link and name match agree,1075531,1075531
+119316,"Trex Company, Inc.",1069878.0,certain,dismissal link and name match agree,1069878,1069878
+119574,"Extreme Networks, Inc.",1078271.0,certain,dismissal link and name match agree,1078271,1078271
+120048,"Heidrick & Struggles International, Inc.",1066605.0,uncertain,dismissal link only (no current SEC name match),1066605,
+120093,CNX Resources Corporation,1070412.0,certain,dismissal link and name match agree,1070412,1070412
+120301,"Urban One, Inc.",1041657.0,uncertain,name match only,,1041657
+120444,"WESCO International, Inc.",929008.0,certain,dismissal link and name match agree,929008,929008
+121077,"F5, Inc.",1048695.0,certain,dismissal link and name match agree,1048695,1048695
+121257,"Great Elm Group, Inc.",1831096.0,uncertain,name match only,,1831096
+121382,SBA Communications Corporation,1034054.0,uncertain,name match only,,1034054
+121440,United Therapeutics Corporation,1082554.0,certain,dismissal link and name match agree,1082554,1082554
+121718,"Juniper Networks, Inc.",1043604.0,uncertain,dismissal link only (no current SEC name match),1043604,
+121815,"Encore Capital Group, Inc.",1084961.0,uncertain,name match only,,1084961
+122172,"Ziff Davis, Inc.",1084048.0,certain,dismissal link and name match agree,1084048,1084048
+122380,Lennox International Inc.,1069202.0,certain,dismissal link and name match agree,1069202,1069202
+122394,"Perficient, Inc.",1085869.0,uncertain,dismissal link only (no current SEC name match),1085869,
+122902,"NetScout Systems, Inc.",1078075.0,uncertain,name match only,,1078075
+123998,SWK Holdings Corporation,,none,no CIK found,,
+124046,Diversified Healthcare Trust,1075415.0,uncertain,name match only,,1075415
+124434,"BlackRock, Inc.",2012383.0,uncertain,name match only,,2012383
+124775,"CIRCOR International, Inc.",1091883.0,uncertain,dismissal link only (no current SEC name match),1091883,
+125014,"PCTEL, Inc.",1057083.0,uncertain,dismissal link only (no current SEC name match),1057083,
+125240,"World Wrestling Entertainment, LLC",1091907.0,uncertain,dismissal link only (no current SEC name match),1091907,
+125595,"Akamai Technologies, Inc.",1086222.0,certain,dismissal link and name match agree,1086222,1086222
+125794,"NeoGenomics, Inc.",1077183.0,certain,dismissal link and name match agree,1077183,1077183
+126136,"Charter Communications, Inc.",1091667.0,certain,dismissal link and name match agree,1091667,1091667
+126296,"Expedia Group, Inc.",1324424.0,certain,dismissal link and name match agree,1324424,1324424
+126423,Onto Innovation Inc.,704532.0,certain,dismissal link and name match agree,704532,704532
+126554,"Agilent Technologies, Inc.",1090872.0,certain,dismissal link and name match agree,1090872,1090872
+126721,Teledyne Technologies Incorporated,1094285.0,uncertain,dismissal link only (no current SEC name match),1094285,
+128978,Packaging Corporation of America,75677.0,certain,dismissal link and name match agree,75677,75677
+129441,"Zynex, Inc.",,none,no CIK found,,
+133288,Silicon Laboratories Inc.,1038074.0,certain,dismissal link and name match agree,1038074,1038074
+133366,Edwards Lifesciences Corporation,1099800.0,uncertain,name match only,,1099800
+133367,Edgewell Personal Care Company,1096752.0,certain,dismissal link and name match agree,1096752,1096752
+133766,"HealthStream, Inc.",1095565.0,uncertain,name match only,,1095565
+133767,"Krispy Kreme, Inc.",1100270.0,uncertain,sources disagree,1100270,1857154
+133768,"MetLife, Inc.",1099219.0,uncertain,name match only,,1099219
+133869,"LivePerson, Inc.",,none,no CIK found,,
+133885,"Exelixis, Inc.",939767.0,certain,dismissal link and name match agree,939767,939767
+134932,ON Semiconductor Corporation,1097864.0,certain,dismissal link and name match agree,1097864,1097864
+135484,"Frontier Communications Parent, Inc.",20520.0,uncertain,dismissal link only (no current SEC name match),20520,
+135788,"CEVA, Inc.",1173489.0,uncertain,name match only,,1173489
+135990,"NRG Energy, Inc.",1013871.0,certain,dismissal link and name match agree,1013871,1013871
+136265,PacWest Bancorp,,none,no CIK found,,
+136648,Visteon Corporation,1111335.0,certain,dismissal link and name match agree,1111335,1111335
+136725,"Intuitive Surgical, Inc.",1035267.0,certain,dismissal link and name match agree,1035267,1035267
+137131,"Charles River Laboratories International, Inc.",1100682.0,uncertain,name match only,,1100682
+137351,"Berkshire Hills Bancorp, Inc.",,none,no CIK found,,
+137602,"Axcelis Technologies, Inc.",1113232.0,certain,dismissal link and name match agree,1113232,1113232
+138205,"Illumina, Inc.",1110803.0,certain,dismissal link and name match agree,1110803,1110803
+138483,Bruker Corporation,1109354.0,uncertain,name match only,,1109354
+138743,"Equinix, Inc.",1101239.0,uncertain,name match only,,1101239
+139025,"Pinnacle Financial Partners, Inc.",2082866.0,uncertain,name match only,,2082866
+139665,Moody's Corporation,1059556.0,certain,dismissal link and name match agree,1059556,1059556
+139804,"TTM Technologies, Inc.",1116942.0,certain,dismissal link and name match agree,1116942,1116942
+140073,Integer Holdings Corporation,1114483.0,uncertain,dismissal link only (no current SEC name match),1114483,
+140541,"Tapestry, Inc.",1116132.0,certain,dismissal link and name match agree,1116132,1116132
+141178,Inseego Corp.,1022652.0,certain,dismissal link and name match agree,1022652,1022652
+141359,"Resources Connection, Inc.",1084765.0,certain,dismissal link and name match agree,1084765,1084765
+141384,"Align Technology, Inc.",1097149.0,certain,dismissal link and name match agree,1097149,1097149
+141459,Garmin Ltd.,1121788.0,uncertain,name match only,,1121788
+141496,Dynavax Technologies Corporation,1029142.0,uncertain,dismissal link only (no current SEC name match),1029142,
+141913,Global Payments Inc.,1123360.0,certain,dismissal link and name match agree,1123360,1123360
+142337,"Northern Oil and Gas, Inc.",1104485.0,certain,dismissal link and name match agree,1104485,1104485
+142460,Peabody Energy Corporation,1064728.0,certain,dismissal link and name match agree,1064728,1064728
+142814,Synaptics Incorporated,817720.0,uncertain,dismissal link only (no current SEC name match),817720,
+142953,"Mondelez International, Inc.",1103982.0,certain,dismissal link and name match agree,1103982,1103982
+142956,"Omnicell, Inc.",926326.0,uncertain,name match only,,926326
+143356,"Prudential Financial, Inc.",1137774.0,uncertain,name match only,,1137774
+143357,Accenture plc,1467373.0,uncertain,name match only,,1467373
+143912,"Axon Enterprise, Inc.",1069183.0,uncertain,name match only,,1069183
+143974,"Bread Financial Holdings, Inc.",1101215.0,certain,dismissal link and name match agree,1101215,1101215
+144009,Willis Towers Watson Public Limited Company,,none,no CIK found,,
+144396,"Cross Country Healthcare, Inc.",1141103.0,uncertain,dismissal link only (no current SEC name match),1141103,
+144435,Bunge Limited,,none,no CIK found,,
+144437,"PDF Solutions, Inc.",1120914.0,uncertain,name match only,,1120914
+144520,"AMN Healthcare Services, Inc.",1142750.0,certain,dismissal link and name match agree,1142750,1142750
+144559,"Zimmer Biomet Holdings, Inc.",1136869.0,certain,dismissal link and name match agree,1136869,1136869
+144640,"Asbury Automotive Group, Inc.",1144980.0,certain,dismissal link and name match agree,1144980,1144980
+144998,"XPO, Inc.",1166003.0,certain,dismissal link and name match agree,1166003,1166003
+145041,Big 5 Sporting Goods Corporation,,none,no CIK found,,
+145046,"Elevance Health, Inc.",1156039.0,uncertain,name match only,,1156039
+145049,GameStop Corp.,1326380.0,certain,dismissal link and name match agree,1326380,1326380
+145308,"WW International, Inc.",105319.0,certain,dismissal link and name match agree,105319,105319
+145552,Centene Corporation,1071739.0,uncertain,name match only,,1071739
+145701,"Principal Financial Group, Inc.",1126328.0,uncertain,name match only,,1126328
+145977,"Advance Auto Parts, Inc.",1158449.0,certain,dismissal link and name match agree,1158449,1158449
+146017,"Acuity Brands, Inc.",1144215.0,uncertain,dismissal link only (no current SEC name match),1144215,
+146616,Corcept Therapeutics Incorporated,,none,no CIK found,,
+146648,"Cutera, Inc.",1162461.0,uncertain,dismissal link only (no current SEC name match),1162461,
+147204,"Cogent Communications Holdings, Inc.",1158324.0,uncertain,name match only,,1158324
+147305,JetBlue Airways Corporation,1158463.0,certain,dismissal link and name match agree,1158463,1158463
+147708,"Calavo Growers, Inc.",1133470.0,uncertain,dismissal link only (no current SEC name match),1133470,
+147849,"Computer Programs and Systems, Inc.",,none,no CIK found,,
+147988,AECOM,868857.0,certain,dismissal link and name match agree,868857,868857
+148349,TransDigm Group Incorporated,1260221.0,uncertain,dismissal link only (no current SEC name match),1260221,
+148390,"FormFactor, Inc.",1039399.0,certain,dismissal link and name match agree,1039399,1039399
+148391,"Kirkland's, Inc.",1056285.0,uncertain,dismissal link only (no current SEC name match),1056285,
+148470,"Red Robin Gourmet Burgers, Inc.",1171759.0,certain,dismissal link and name match agree,1171759,1171759
+148950,"EnPro Industries, Inc.",1164863.0,uncertain,dismissal link only (no current SEC name match),1164863,
+149070,CME Group Inc.,1156375.0,uncertain,name match only,,1156375
+149177,"Nexstar Media Group, Inc.",1142417.0,uncertain,name match only,,1142417
+149318,"Wynn Resorts, Limited",1174922.0,uncertain,dismissal link only (no current SEC name match),1174922,
+149337,"Nasdaq, Inc.",1120193.0,uncertain,name match only,,1120193
+149618,"Banc of California, Inc.",1169770.0,uncertain,name match only,,1169770
+150139,"DICK'S Sporting Goods, Inc.",1089063.0,certain,dismissal link and name match agree,1089063,1089063
+150278,"Carter's, Inc.",1060822.0,certain,dismissal link and name match agree,1060822,1060822
+150279,"Provident Financial Services, Inc.",1178970.0,uncertain,name match only,,1178970
+150306,"Texas Capital Bancshares, Inc.",1077428.0,uncertain,name match only,,1077428
+150477,"PRA Group, Inc.",1185348.0,uncertain,name match only,,1185348
+150481,"Saia, Inc.",1177702.0,certain,dismissal link and name match agree,1177702,1177702
+150937,Seagate Technology Holdings plc,1137789.0,uncertain,name match only,,1137789
+151630,"Halozyme Therapeutics, Inc.",1159036.0,certain,dismissal link and name match agree,1159036,1159036
+152149,"Molina Healthcare, Inc.",1179929.0,uncertain,name match only,,1179929
+153130,AXIS Capital Holdings Limited,,none,no CIK found,,
+154758,ModivCare Inc.,1220754.0,uncertain,dismissal link only (no current SEC name match),1220754,
+155394,LKQ Corporation,1065696.0,certain,dismissal link and name match agree,1065696,1065696
+156153,Adeia Inc.,1690666.0,uncertain,sources disagree,1690666,1803696
+156155,TD SYNNEX Corporation,1177394.0,certain,dismissal link and name match agree,1177394,1177394
+156383,American Equity Investment Life Holding Company,,none,no CIK found,,
+156614,"Conn's, Inc.",1223389.0,uncertain,dismissal link only (no current SEC name match),1223389,
+156617,"Acorda Therapeutics, Inc.",,none,no CIK found,,
+156633,"Universal Technical Institute, Inc.",1261654.0,certain,dismissal link and name match agree,1261654,1261654
+156861,"Tempur Sealy International, Inc.",1206264.0,uncertain,dismissal link only (no current SEC name match),1206264,
+156953,Hilltop Holdings Inc.,1265131.0,uncertain,name match only,,1265131
+157057,"Assurant, Inc.",1267238.0,uncertain,name match only,,1267238
+157153,"Compass Minerals International, Inc.",1227654.0,certain,dismissal link and name match agree,1227654,1227654
+157373,Vistra Corp.,1692819.0,uncertain,name match only,,1692819
+157679,"Spirit Realty Capital, Inc.",,none,no CIK found,,
+157855,"Salesforce, Inc.",1108524.0,certain,dismissal link and name match agree,1108524,1108524
+157955,Assured Guaranty Ltd.,1273813.0,uncertain,name match only,,1273813
+158053,"New York Mortgage Trust, Inc.",,none,no CIK found,,
+158354,"Genworth Financial, Inc.",1276520.0,uncertain,name match only,,1276520
+158563,"Cytokinetics, Incorporated",,none,no CIK found,,
+158587,"The Bancorp, Inc.",1295401.0,uncertain,name match only,,1295401
+158742,MarketAxess Holdings Inc.,1278021.0,uncertain,name match only,,1278021
+158743,"B&G Foods, Inc.",1278027.0,certain,dismissal link and name match agree,1278027,1278027
+160173,"Arbor Realty Trust, Inc.",1253986.0,uncertain,name match only,,1253986
+160211,"Domino's Pizza, Inc.",1286681.0,certain,dismissal link and name match agree,1286681,1286681
+160225,Mastercard Incorporated,,none,no CIK found,,
+160329,Alphabet Inc.,1652044.0,certain,dismissal link and name match agree,1652044,1652044
+160376,"Texas Roadhouse, Inc.",1289460.0,certain,dismissal link and name match agree,1289460,1289460
+160479,Extra Space Storage Inc.,1289490.0,uncertain,name match only,,1289490
+160668,"Innoviva, Inc.",1080014.0,certain,dismissal link and name match agree,1080014,1080014
+160684,Westlake Corporation,1262823.0,uncertain,name match only,,1262823
+160706,DiamondRock Hospitality Company,1298946.0,uncertain,name match only,,1298946
+160776,Signature Bank,,none,no CIK found,,
+160785,Viad Corp,884219.0,uncertain,dismissal link only (no current SEC name match),884219,
+160888,"Monolithic Power Systems, Inc.",1280452.0,uncertain,name match only,,1280452
+160893,EnerSys,1289308.0,certain,dismissal link and name match agree,1289308,1289308
+160913,"Ormat Technologies, Inc.",1296445.0,certain,dismissal link and name match agree,1296445,1296445
+160990,CubeSmart,1298675.0,uncertain,name match only,,1298675
+160991,"Digital Realty Trust, Inc.",1297996.0,uncertain,name match only,,1297996
+161844,Las Vegas Sands Corp.,1300514.0,certain,dismissal link and name match agree,1300514,1300514
+162127,"Consolidated Communications Holdings, Inc.",1304421.0,uncertain,dismissal link only (no current SEC name match),1304421,
+162129,The Mosaic Company,1285785.0,certain,dismissal link and name match agree,1285785,1285785
+162160,"Medical Properties Trust, Inc.",1287865.0,uncertain,name match only,,1287865
+162254,Celanese Corporation,1306830.0,certain,dismissal link and name match agree,1306830,1306830
+162335,Prestige Consumer Healthcare Inc.,1295947.0,certain,dismissal link and name match agree,1295947,1295947
+162354,"Dolby Laboratories, Inc.",1308547.0,uncertain,name match only,,1308547
+162385,WEX Inc.,1309108.0,certain,dismissal link and name match agree,1309108,1309108
+162400,"XPEL, Inc.",1767258.0,uncertain,name match only,,1767258
+162404,"LHC Group, Inc.",,none,no CIK found,,
+162449,"ExlService Holdings, Inc.",1297989.0,certain,dismissal link and name match agree,1297989,1297989
+162560,"Axos Financial, Inc.",1299709.0,uncertain,name match only,,1299709
+162887,"DexCom, Inc.",1093557.0,certain,dismissal link and name match agree,1093557,1093557
+162988,Zumiez Inc.,1318008.0,uncertain,name match only,,1318008
+163036,"Builders FirstSource, Inc.",1316835.0,certain,dismissal link and name match agree,1316835,1316835
+163113,Koppers Holdings Inc.,1315257.0,certain,dismissal link and name match agree,1315257,1315257
+163610,"Intercontinental Exchange, Inc.",1571949.0,uncertain,name match only,,1571949
+163668,Lincoln Educational Services Corporation,1286613.0,certain,dismissal link and name match agree,1286613,1286613
+163765,Cooper-Standard Holdings Inc.,1320461.0,certain,dismissal link and name match agree,1320461,1320461
+163884,Franklin Street Properties Corp.,1031316.0,uncertain,name match only,,1031316
+163891,"Ruth's Hospitality Group, Inc.",1324272.0,uncertain,dismissal link only (no current SEC name match),1324272,
+163924,"James River Group Holdings, Ltd.",1620459.0,uncertain,name match only,,1620459
+163946,"CF Industries Holdings, Inc.",1324404.0,certain,dismissal link and name match agree,1324404,1324404
+163983,"TreeHouse Foods, Inc.",1320695.0,uncertain,dismissal link only (no current SEC name match),1320695,
+164296,"Warner Bros. Discovery, Inc.",1437107.0,uncertain,dismissal link only (no current SEC name match),1437107,
+164363,Tronox Holdings plc,1530804.0,uncertain,name match only,,1530804
+164416,iRobot Corporation,,none,no CIK found,,
+164471,Restaurant Brands International Inc.,1618756.0,uncertain,name match only,,1618756
+164557,RBC Bearings Incorporated,,none,no CIK found,,
+164572,"AMERISAFE, Inc.",1018979.0,uncertain,name match only,,1018979
+164633,"Home Bancshares, Inc. (Conway, AR)",,none,no CIK found,,
+164708,"Ameriprise Financial, Inc.",820027.0,uncertain,name match only,,820027
+164755,"Crocs, Inc.",1334036.0,certain,dismissal link and name match agree,1334036,1334036
+165051,SunPower Corporation,1838987.0,uncertain,name match only,,1838987
+165052,"Under Armour, Inc.",1336917.0,certain,dismissal link and name match agree,1336917,1336917
+165123,"Leidos Holdings, Inc.",1336920.0,certain,dismissal link and name match agree,1336920,1336920
+165264,"Fidelity National Financial, Inc.",1331875.0,uncertain,name match only,,1331875
+165746,"Live Nation Entertainment, Inc.",1335258.0,certain,dismissal link and name match agree,1335258,1335258
+165914,"Chipotle Mexican Grill, Inc.",1058090.0,certain,dismissal link and name match agree,1058090,1058090
+165993,"Fidelity National Information Services, Inc.",1136893.0,certain,dismissal link and name match agree,1136893,1136893
+166213,"Liquidity Services, Inc.",1235468.0,uncertain,name match only,,1235468
+166435,Vanda Pharmaceuticals Inc.,1347178.0,uncertain,name match only,,1347178
+166593,"Synchronoss Technologies, Inc.",1131554.0,uncertain,dismissal link only (no current SEC name match),1131554,
+170384,Gogo Inc.,1537054.0,certain,dismissal link and name match agree,1537054,1537054
+170396,"Customers Bancorp, Inc.",1488813.0,uncertain,name match only,,1488813
+170527,"Post Holdings, Inc.",1530950.0,certain,dismissal link and name match agree,1530950,1530950
+170617,"Meta Platforms, Inc.",1326801.0,uncertain,name match only,,1326801
+170750,"Diamondback Energy, Inc.",1539838.0,uncertain,name match only,,1539838
+170841,Phillips 66,1534701.0,uncertain,name match only,,1534701
+171002,"Globus Medical, Inc.",1237831.0,certain,dismissal link and name match agree,1237831,1237831
+171007,"ServiceNow, Inc.",1373715.0,certain,dismissal link and name match agree,1373715,1373715
+171049,"Bloomin' Brands, Inc.",1546417.0,certain,dismissal link and name match agree,1546417,1546417
+171067,"Palo Alto Networks, Inc.",1327567.0,certain,dismissal link and name match agree,1327567,1327567
+171141,"Five Below, Inc.",1177609.0,certain,dismissal link and name match agree,1177609,1177609
+174022,Anywhere Real Estate Inc.,,none,no CIK found,,
+174049,"PGT Innovations, Inc.",1354327.0,uncertain,dismissal link only (no current SEC name match),1354327,
+174077,"Commvault Systems, Inc.",1169561.0,certain,dismissal link and name match agree,1169561,1169561
+174236,Select Medical Holdings Corporation,1035688.0,uncertain,dismissal link only (no current SEC name match),1035688,
+174310,"KBR, Inc.",1357615.0,certain,dismissal link and name match agree,1357615,1357615
+174389,"eHealth, Inc.",1333493.0,uncertain,name match only,,1333493
+174390,"LeMaitre Vascular, Inc.",1158895.0,uncertain,name match only,,1158895
+174729,Travel + Leisure Co.,,none,no CIK found,,
+174744,Evercore Inc.,1360901.0,uncertain,name match only,,1360901
+175007,Allegiant Travel Company,1362468.0,uncertain,name match only,,1362468
+175263,The Western Union Company,1365135.0,uncertain,name match only,,1365135
+175269,"Celsius Holdings, Inc.",1341766.0,certain,dismissal link and name match agree,1341766,1341766
+175307,"Douglas Emmett, Inc.",1364250.0,uncertain,name match only,,1364250
+175319,Hanesbrands Inc.,1359841.0,uncertain,dismissal link only (no current SEC name match),1359841,
+175404,"First Solar, Inc.",1274494.0,certain,dismissal link and name match agree,1274494,1274494
+175900,"Sally Beauty Holdings, Inc.",1368458.0,certain,dismissal link and name match agree,1368458,1368458
+175955,IPG Photonics Corporation,1111928.0,uncertain,name match only,,1111928
+175966,"Catalyst Pharmaceuticals, Inc.",,none,no CIK found,,
+176022,Emergent BioSolutions Inc.,1367644.0,certain,dismissal link and name match agree,1367644,1367644
+176362,"AeroVironment, Inc.",1368622.0,certain,dismissal link and name match agree,1368622,1368622
+176567,"Super Micro Computer, Inc.",1375365.0,uncertain,name match only,,1375365
+176591,"Employers Holdings, Inc.",1379041.0,uncertain,name match only,,1379041
+176701,"Interactive Brokers Group, Inc.",1381197.0,uncertain,name match only,,1381197
+176760,Domtar Corporation,1381531.0,uncertain,dismissal link only (no current SEC name match),1381531,
+176840,"Ring Energy, Inc.",1384195.0,certain,dismissal link and name match agree,1384195,1384195
+176928,"Broadridge Financial Solutions, Inc.",1383312.0,certain,dismissal link and name match agree,1383312,1383312
+177088,Blackstone Inc.,1393818.0,uncertain,name match only,,1393818
+177108,"Cinemark Holdings, Inc.",1385280.0,certain,dismissal link and name match agree,1385280,1385280
+177111,"TechTarget, Inc.",1293282.0,uncertain,sources disagree,1293282,2018064
+177227,Insulet Corporation,1145197.0,certain,dismissal link and name match agree,1145197,1145197
+177267,TE Connectivity Ltd.,1385157.0,uncertain,name match only,,1385157
+177287,Jazz Pharmaceuticals plc,1232524.0,uncertain,name match only,,1232524
+177376,Discover Financial Services,,none,no CIK found,,
+177780,"comScore, Inc.",1158172.0,certain,dismissal link and name match agree,1158172,1158172
+177881,Masimo Corporation,,none,no CIK found,,
+177943,"DHI Group, Inc.",1393883.0,certain,dismissal link and name match agree,1393883,1393883
+177983,Genpact Limited,,none,no CIK found,,
+178015,Lululemon Athletica Inc.,1397187.0,certain,dismissal link and name match agree,1397187,1397187
+178073,"B. Riley Financial, Inc.",1464790.0,uncertain,dismissal link only (no current SEC name match),1464790,
+178157,"MiMedx Group, Inc.",1376339.0,certain,dismissal link and name match agree,1376339,1376339
+178310,Teradata Corporation,816761.0,certain,dismissal link and name match agree,816761,816761
+178371,"Maiden Holdings, Ltd.",1412100.0,uncertain,name match only,,1412100
+178507,MSCI Inc.,1408198.0,uncertain,name match only,,1408198
+178539,Retail Opportunity Investments Corp.,,none,no CIK found,,
+178672,"CVR Energy, Inc.",1376139.0,certain,dismissal link and name match agree,1376139,1376139
+178704,"Ulta Beauty, Inc.",1403568.0,certain,dismissal link and name match agree,1403568,1403568
+178797,"American Public Education, Inc.",1201792.0,certain,dismissal link and name match agree,1201792,1201792
+178803,"The Ensign Group, Inc.",1125376.0,certain,dismissal link and name match agree,1125376,1125376
+178806,"LL Flooring Holdings, Inc.",1396033.0,uncertain,dismissal link only (no current SEC name match),1396033,
+178823,American Coastal Insurance Corporation,1401521.0,uncertain,name match only,,1401521
+178865,"Rubicon Technology, Inc.",1410172.0,uncertain,dismissal link only (no current SEC name match),1410172,
+178976,"Stride, Inc.",1157408.0,certain,dismissal link and name match agree,1157408,1157408
+179077,Forestar Group Inc.,1406587.0,uncertain,name match only,,1406587
+179132,"Orion Group Holdings, Inc.",1402829.0,certain,dismissal link and name match agree,1402829,1402829
+179288,DallasNews Corporation,1413898.0,uncertain,dismissal link only (no current SEC name match),1413898,
+179413,"Cardiovascular Systems, Inc.",1180145.0,uncertain,dismissal link only (no current SEC name match),1180145,
+179437,"American Water Works Company, Inc.",1410636.0,certain,dismissal link and name match agree,1410636,1410636
+179534,Visa Inc.,1403161.0,uncertain,name match only,,1403161
+179577,Enovis Corporation,1420800.0,certain,dismissal link and name match agree,1420800,1420800
+179583,Fabrinet,1408710.0,uncertain,name match only,,1408710
+179621,Philip Morris International Inc.,1413329.0,certain,dismissal link and name match agree,1413329,1413329
+179657,"Hillenbrand, Inc.",1417398.0,uncertain,dismissal link only (no current SEC name match),1417398,
+179690,SolarWinds Corporation,1739942.0,uncertain,dismissal link only (no current SEC name match),1739942,
+179819,Quanex Building Products Corporation,1423221.0,certain,dismissal link and name match agree,1423221,1423221
+179843,"Intrepid Potash, Inc.",1421461.0,certain,dismissal link and name match agree,1421461,1421461
+179974,"HCI Group, Inc.",1400810.0,uncertain,name match only,,1400810
+180083,"Grand Canyon Education, Inc.",1434588.0,uncertain,name match only,,1434588
+180272,"Black Knight, Inc.",1627014.0,uncertain,dismissal link only (no current SEC name match),1627014,
+180405,"Activision Blizzard, Inc.",,none,no CIK found,,
+180423,"LendingTree, Inc.",1434621.0,uncertain,name match only,,1434621
+180466,John Bean Technologies Corporation,1433660.0,uncertain,dismissal link only (no current SEC name match),1433660,
+180483,"Berry Global Group, Inc.",1378992.0,uncertain,dismissal link only (no current SEC name match),1378992,
+180646,MYR Group Inc.,700923.0,certain,dismissal link and name match agree,700923,700923
+180652,"Verisk Analytics, Inc.",1442145.0,uncertain,name match only,,1442145
+180711,Broadcom Inc.,1730168.0,uncertain,name match only,,1730168
+181269,Green Plains Inc.,1309402.0,certain,dismissal link and name match agree,1309402,1309402
+181931,Clearwater Paper Corporation,1441236.0,certain,dismissal link and name match agree,1441236,1441236
+181989,"U.S. Silica Holdings, Inc.",1524741.0,uncertain,dismissal link only (no current SEC name match),1524741,
+182701,Office Properties Income Trust,1456772.0,uncertain,name match only,,1456772
+183283,Addus HomeCare Corporation,1468328.0,certain,dismissal link and name match agree,1468328,1468328
+183324,PennyMac Mortgage Investment Trust,1464423.0,uncertain,name match only,,1464423
+183366,Hyatt Hotels Corporation,1468174.0,uncertain,name match only,,1468174
+183377,"Fortinet, Inc.",1262039.0,uncertain,name match only,,1262039
+183388,"Starwood Property Trust, Inc.",1465128.0,uncertain,name match only,,1465128
+183581,"OPENLANE, Inc.",1395942.0,certain,dismissal link and name match agree,1395942,1395942
+183606,"Apollo Commercial Real Estate Finance, Inc.",,none,no CIK found,,
+183636,R1 RCM Inc.,1472595.0,uncertain,dismissal link only (no current SEC name match),1472595,
+183640,Iridium Communications Inc.,1418819.0,uncertain,name match only,,1418819
+183736,Generac Holdings Inc.,1474735.0,uncertain,name match only,,1474735
+183780,Two Harbors Investment Corp.,1465740.0,uncertain,name match only,,1465740
+183822,"ARMOUR Residential REIT, Inc.",1428205.0,uncertain,name match only,,1428205
+183830,Pebblebrook Hotel Trust,1474098.0,uncertain,name match only,,1474098
+183903,"Calix, Inc.",1406666.0,uncertain,name match only,,1406666
+183942,Sensata Technologies Holding plc,1477294.0,uncertain,name match only,,1477294
+183974,"SPS Commerce, Inc.",1092699.0,uncertain,name match only,,1092699
+184256,"Ironwood Pharmaceuticals, Inc.",1446847.0,certain,dismissal link and name match agree,1446847,1446847
+184263,"QuinStreet, Inc.",1117297.0,uncertain,name match only,,1117297
+184323,"Express, Inc.",1483510.0,uncertain,dismissal link only (no current SEC name match),1483510,
+184392,Green Dot Corporation,1386278.0,certain,dismissal link and name match agree,1386278,1386278
+184442,Chord Energy Corporation,1486159.0,certain,dismissal link and name match agree,1486159,1486159
+184500,"Cboe Global Markets, Inc.",1374310.0,uncertain,name match only,,1374310
+184551,"MaxLinear, Inc.",1288469.0,uncertain,name match only,,1288469
+184576,"Envestnet, Inc.",,none,no CIK found,,
+184604,Alpha and Omega Semiconductor Limited,,none,no CIK found,,
+184688,Chatham Lodging Trust,1476045.0,uncertain,name match only,,1476045
+184700,"FLEETCOR Technologies, Inc.",,none,no CIK found,,
+184725,NXP Semiconductors N.V.,1413447.0,uncertain,name match only,,1413447
+184899,First American Financial Corporation,1472787.0,uncertain,name match only,,1472787
+184996,"Tesla, Inc.",1318605.0,uncertain,name match only,,1318605
+185018,"Hudson Pacific Properties, Inc.",1482512.0,uncertain,name match only,,1482512
+185195,"Vera Bradley, Inc.",1495320.0,certain,dismissal link and name match agree,1495320,1495320
+185229,"BWX Technologies, Inc.",1486957.0,certain,dismissal link and name match agree,1486957,1486957
+185339,"STAG Industrial, Inc.",1479094.0,uncertain,name match only,,1479094
+185370,"Walker & Dunlop, Inc.",1497770.0,uncertain,name match only,,1497770
+185375,"EVERTEC, Inc.",1559865.0,certain,dismissal link and name match agree,1559865,1559865
+185396,"Summit Hotel Properties, Inc.",1497645.0,uncertain,name match only,,1497645
+185453,Whitestone REIT,,none,no CIK found,,
+185532,Targa Resources Corp.,1389170.0,certain,dismissal link and name match agree,1389170,1389170
+185549,"American Assets Trust, Inc.",1500217.0,uncertain,name match only,,1500217
+185618,"Sabra Health Care REIT, Inc.",1492298.0,uncertain,name match only,,1492298
+185824,"BankUnited, Inc.",1504008.0,uncertain,name match only,,1504008
+185836,"Pacira BioSciences, Inc.",,none,no CIK found,,
+186159,"Supernus Pharmaceuticals, Inc.",,none,no CIK found,,
+186310,"Huntington Ingalls Industries, Inc.",1501585.0,uncertain,name match only,,1501585
+186773,"SunCoke Energy, Inc.",1514705.0,certain,dismissal link and name match agree,1514705,1514705
+186858,Aramark,1584509.0,certain,dismissal link and name match agree,1584509,1584509
+186960,"The Chefs' Warehouse, Inc.",1517175.0,uncertain,name match only,,1517175
+186989,Marathon Petroleum Corporation,1510295.0,certain,dismissal link and name match agree,1510295,1510295
+187164,"HomeStreet, Inc.",,none,no CIK found,,
+187406,AMC Networks Inc.,,none,no CIK found,,
+187450,"Enphase Energy, Inc.",1463101.0,certain,dismissal link and name match agree,1463101,1463101
+187551,Trinseo PLC,1519061.0,uncertain,name match only,,1519061
+187696,"Proto Labs, Inc.",1443669.0,certain,dismissal link and name match agree,1443669,1443669
+187697,"EPAM Systems, Inc.",1352010.0,uncertain,name match only,,1352010
+187698,"Civitas Resources, Inc.",1509589.0,uncertain,dismissal link only (no current SEC name match),1509589,
+187740,"MACOM Technology Solutions Holdings, Inc.",1493594.0,certain,dismissal link and name match agree,1493594,1493594
+187775,"Chuy's Holdings, Inc.",,none,no CIK found,,
+187812,Matador Resources Company,1520006.0,uncertain,name match only,,1520006
+187833,"Fiesta Restaurant Group, Inc.",1534992.0,uncertain,dismissal link only (no current SEC name match),1534992,
+187961,"Vital Energy, Inc.",1528129.0,uncertain,dismissal link only (no current SEC name match),1528129,
+188255,"Fortune Brands Innovations, Inc.",1519751.0,certain,dismissal link and name match agree,1519751,1519751
+189491,Xylem Inc.,1524472.0,certain,dismissal link and name match agree,1524472,1524472
+189517,"Enova International, Inc.",1529864.0,uncertain,name match only,,1529864
+189579,Grocery Outlet Holding Corp.,1771515.0,certain,dismissal link and name match agree,1771515,1771515
+190963,National Bank Holdings Corporation,1475841.0,uncertain,name match only,,1475841
+191255,Marriott Vacations Worldwide Corporation,1524358.0,uncertain,name match only,,1524358
+192255,"Acadia Healthcare Company, Inc.",1520697.0,certain,dismissal link and name match agree,1520697,1520697
+196159,PBF Energy Inc.,1534504.0,uncertain,name match only,,1534504
+196268,Yelp Inc.,1345016.0,uncertain,name match only,,1345016
+198058,Capri Holdings Limited,,none,no CIK found,,
+199356,"Tripadvisor, Inc.",1526520.0,uncertain,name match only,,1526520
+258869,"Tri Pointe Homes, Inc.",,none,no CIK found,,
+259518,Janus Henderson Group plc,,none,no CIK found,,
+260774,"CBRE Group, Inc.",1138118.0,uncertain,name match only,,1138118
+260893,"Blackbaud, Inc.",1280058.0,certain,dismissal link and name match agree,1280058,1280058
+264385,"NuVasive, Inc.",1142596.0,uncertain,dismissal link only (no current SEC name match),1142596,
+264387,"AngioDynamics, Inc.",1275187.0,certain,dismissal link and name match agree,1275187,1275187
+264395,"Greenhill & Co., Inc.",,none,no CIK found,,
+264416,"Ultra Clean Holdings, Inc.",1275014.0,certain,dismissal link and name match agree,1275014,1275014
+266257,MidCap Financial Investment Corporation,1278752.0,uncertain,name match only,,1278752
+266315,Kite Realty Group Trust,1286043.0,uncertain,name match only,,1286043
+285085,uniQure N.V.,1590560.0,uncertain,name match only,,1590560
+287462,FutureFuel Corp.,1337298.0,certain,dismissal link and name match agree,1337298,1337298
+294524,LyondellBasell Industries N.V.,1489393.0,uncertain,name match only,,1489393
+316056,Allegion plc,1579241.0,uncertain,name match only,,1579241
+317264,Dorian LPG Ltd.,1596993.0,uncertain,name match only,,1596993
+326688,nVent Electric plc,1720635.0,uncertain,name match only,,1720635
+328795,"Arcosa, Inc.",,none,no CIK found,,

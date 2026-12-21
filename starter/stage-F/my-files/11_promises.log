@@ -1,0 +1,18 @@
+candidates coded: 248; promises (is_promise = yes): 179; uncertain: 48; no: 21
+financial guidance among promises: 49
+quote check: 248/248 candidate rows pass; promises 179/179
+promises by firm: General Mill 28, Vera Bradley 21, Williams-Son 18, JAKKS Pacifi 18, Charter Comm 16, Walt Disney 15, lululemon 10, Ulta Beauty 10, Molson Coors 10, Mercer Inter 7, Kohl's 7, General Moto 6, Boyd Gaming 5, Starbucks 4, OGE Energy 4
+
+Table 1 Panel A:
+status       promises  delivered_on_time  delivered_late  not_delivered  delivered_no_deadline  no_evidence  unmeasurable  not_yet_due  broken_share
+specificity                                                                                                                                         
+1-2                61                  0               0              0                     12            1            48            0           NaN
+3                  68                 31               0              9                     14           11             3            0          0.22
+4                  33                 16               2              3                      1           11             0            0          0.24
+5                  17                  9               0              5                      0            3             0            0          0.36
+All               179                 56               2             17                     27           26            51            0          0.25
+
+Panel B left empty: promises were coded only from 2015-2019 releases, so the
+3 years after a breach (to 2022) have no coded promises to count; with 19
+broken promises across 15 firms, a before/after comparison by CEO would not
+be meaningful. Panel B needs option 3 (call transcripts) or coding 2020-2022.

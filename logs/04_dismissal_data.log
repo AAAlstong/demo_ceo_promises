@@ -1,0 +1,5 @@
+Zenodo record 17725939: Open Sourced Database for CEO Dismissal 1992-2023 (version 10Oct2024, licence cc-by-4.0)
+CEO Dismissal Database Documentation 10Oct24.docx  22,356 bytes  sha256 9b39ff41489987fb
+CEO Dismissal Database Posted to Web 10Oct24.xlsx  3,372,431 bytes  sha256 478f37451315f628
+rows 9,038, columns 15
+columns: dismissal_dataset_id, coname, gvkey, fyear, co_per_rol, exec_fullname, departure_code, ceo_dismissal, interim_coceo, tenure_no_ceodb, left_ceo_office, date_departure_announced, notes, sources, eight_ks

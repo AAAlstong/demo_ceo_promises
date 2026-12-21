@@ -1,0 +1,10 @@
+all promises: 74,017; firms 1,661; CEOs 3,307
+date range: 2010-01 to 2022-12
+horizon numeric: 35,958 (49%)
+specificity >= 3              36,448 promises  3,074 CEOs
++ numeric horizon             28,169 promises  2,940 CEOs
++ deadline by 2019-12-31      19,866 promises  2,355 CEOs
+expected broken (x 21%): ~4,172 promises
+  specificity 3: 6,534 qualifying, ~1,372 broken
+  specificity 4: 6,763 qualifying, ~1,420 broken
+  specificity 5: 6,569 qualifying, ~1,379 broken

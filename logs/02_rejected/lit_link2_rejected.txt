@@ -1,0 +1,26 @@
+Link 2 rejected candidates (all seen in OpenAlex results)
+W1998009917 Flickinger et al. 2015 SMJ, How CEOs protect themselves against dismissal (seed ref) - dismissal protection via status; not about reactions to unmet commitments.
+W3134613782 Gentry et al. 2021 SMJ, CEO turnover/dismissal database (seed ref) - data resource; cite in methods, not literature.
+W2769541355 Pan et al. 2017 SMJ, concrete language and investor reactions (seed ref) - about promise wording, fits link 1.
+W7166663470 Mayew et al. 2026 RAS, usefulness of guidance reports (seed citing) - about guidance information content, not penalties.
+W1926619810 Connelly et al. 2016 SMJ; W2012752128 Gangloff et al. 2016 JOM - investor reactions to CEO succession after misconduct; misconduct, not broken commitments.
+W4206466587 Hersel et al. 2022 AMJ - shareholder trust after misconduct; same reason.
+W2586583736 Hubbard et al. 2017 SMJ - CSR and CEO dismissal; less direct.
+W4306969193 Wang et al. 2022 SMJ; W4402310152 Abdulsalam et al. 2024 OrgSci - employee views and dismissal; off-link.
+W2966856493 Shin & You 2019 CGIR - CEO language consistency and dismissal; close but CGIR, kept slots for stronger fits (good backup).
+W3122678582 Huang et al. 2019 JFI - investor disagreement and CEO turnover; backup.
+W7162959498 Lim et al. 2026 SMJ - effect of dismissal on corporate reputation; outcome of dismissal, not of broken commitments.
+W2620955819 Weber & Wiersema 2017 CMR - practitioner-style conceptual; backup.
+W2541531626 Chen, Han & Tan 2016 AOS - investor reactions to guidance attributions; backup.
+W3124572149 Fanning et al. 2018 JFR - experiment, goal vs expectation guidance and investor reaction to misses; backup (relevant to 'specific promise').
+W4205138669 Josefy et al. 2023 Horizons - bad vs good news guidance credibility; backup.
+W3215213601 Noh & Zhou 2021 JBF - executives blaming external factors and market reaction; backup.
+W2606972368 Ye & Yu 2017 JBFA - restatements and analyst behavior; restatement not commitment.
+W3125660836 Druz et al. 2020 FAJ - tone change and analyst reactions; not about unmet commitments.
+W1904978828 Pae et al. 2015 CAR; W2960478595 Alfonso et al. 2019 - career concerns and guidance; fit link 3.
+W2000822019 Haislip et al. 2015 - reputational penalties after IT material weaknesses; off-topic trigger.
+W4403428715 Lel 2024 MS - CEO labor market after environmental failures; misconduct-type trigger.
+W2511618734 Groysberg et al. 2016 HBR - practitioner magazine, no DOI.
+W3123175049 Huang et al. 2015 - no DOI/venue.
+W2923214751 Bae et al. 2015 - no DOI.
+Many earnings-management / meet-or-beat papers (e.g., W2531497899, W4289260161, W2164465790) - about earnings management to beat analyst targets, not penalties for broken executive commitments.

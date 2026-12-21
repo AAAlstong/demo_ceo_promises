@@ -1,0 +1,10 @@
+firms in authors' database: 1,661
+  uncertain  801
+  certain    705
+  none       155
+uncertain by reason:
+  name match only: 557
+  dismissal link only (no current SEC name match): 217
+  sources disagree: 15
+  agree, but dismissal links list 2 CIKs: 11
+  agree, but dismissal links list 3 CIKs: 1

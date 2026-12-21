@@ -1,0 +1,20 @@
+Link 3 rejected candidates (all seen in OpenAlex results)
+
+W1904978828 | 10.1111/1911-3846.12182 | Pae, Song & Yi 2015 CAR, Career Concerns and Management Earnings Guidance | about downward guidance before the outcome, not behavior after a miss; close runner-up
+W4394607746 | 10.1002/smj.3603 | Parker et al. 2024 SMJ, Accentuate the positive? Strategic negativity | expectation management ahead of time, not a response to a miss; runner-up
+W2166289943 | 10.1177/0149206315584821 | Lucas, Knoben & Meeus 2015 JOM, Inconsistency in Performance Feedback and R&D Investment Change | relevant to performance feedback and R&D, but Xu et al. 2018 and Ref et al. 2024 cover it better; slot limit
+W2233491835 | 10.1509/jmr.14.0204 | Chakravarty & Grewal 2016 JMR, Analyst earnings forecasts and advertising and R&D budgets | about meeting targets before the outcome (myopia), not after a penalty; runner-up
+W3181216030 | 10.1016/j.jcorpfin.2021.102037 | Colak & Korkeamaki 2021 JCF, CEO mobility and corporate policy risk | career concerns and risk, but indirect; slot limit
+W3210098185 | 10.1016/j.jbusres.2021.10.034 | Tan et al. 2021 JBR, CEO demission threat and corporate risk-taking | on topic, but the Connelly et al. 2020 SMJ paper is stronger evidence; slot limit
+W3122988278 | 10.1016/j.jbankfin.2018.08.007 | Chen & Ebrahim 2018 JBF, Turnover threat and CEO risk-taking (banking) | banking sample only
+W2803331236 | 10.1111/irfi.12198 | Goyal & Low 2018 IRF, Investor Myopia and CEO Turnover | about new CEOs after turnover, not a penalized CEO who stays
+W2683752676 | 10.5465/amj.2016.0471 | Harrison et al. 2017 AMJ, Saving Face (director exit after negative press or downgrades) | about directors and the board reaction; fits link 2 better
+W3164237396 | 10.1002/smj.3312 | Park, Chung & Rajagopalan 2021 SMJ, CEO and analyst attributions and CEO dismissal | penalty outcome; fits link 2 (also in the seed references)
+W3136057679 | 10.1111/1756-2171.12367 | Aghamolla et al. 2021 RAND, Counter-signaling in management forecasts | theory model of withholding guidance; economics venue; lower priority
+W3123517884 | 10.1007/s11142-015-9329-8 | Brochet, Loumioti & Serafeim 2015 RAST, Disclosure horizon and managerial myopia | from the seed references; about disclosure horizon, not a response to a miss
+W3121173541 | 10.1111/1911-3846.12144 | Hribar & Yang 2015 CAR, CEO Overconfidence and Management Forecasting | from the seed references; about CEO traits, not a response to a miss
+W2542672441 | 10.1002/smj.2561 | Ref & Shapira 2016 SMJ, Performance feedback and entering new markets | outcome is market entry; Ref et al. 2024 kept instead
+W2746339283 | 10.1016/j.jfineco.2018.08.005 | Guo et al. 2018 JFE, Innovation strategy under analyst coverage | about the general level of analyst pressure, not a response to feedback
+W3037859898 | 10.1002/smj.3216 | Keum 2020 SMJ, Innovation, short-termism and strong governance | about governance and the takeover threat, not a response to feedback
+W3121945504 | 10.1016/j.jacceco.2017.11.008 | Bozanic et al. 2017 JAE, Management earnings forecasts and other forward-looking statements | useful measure of forward-looking statements, but not about behavior after a miss
+Various Sustainability/MDPI and Chinese-sample performance-feedback R&D papers (e.g., W3134125364, W4311089329) | lower-tier venues or duplicate findings

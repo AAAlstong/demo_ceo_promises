@@ -1,0 +1,9 @@
+# Step 0 download log  2026-12-20 11:44 UTC
+source commit: e337e78559e4519a8ec5182c518a3aebf92a2835
+LICENSE  1,071 bytes  sha256 1be0bd79ee7cb6cd
+README.md  11,583 bytes  sha256 55630648271bd1a2
+data/CEO_promises_database_2025.csv  8,728,916 bytes  sha256 4ec1756578afafe3
+data/gpt_prompts/promise_system_message.txt  585 bytes  sha256 fd34be3d1c894f8f
+data/gpt_prompts/promise_user_message.txt  5,139 bytes  sha256 dce94bf864efcdbd
+database: 74,017 rows, 9 columns
+columns: gvkey, mostimportantdateutc, companyname, exec_fullname, transcriptid, promise_id, promise-horizon-v2, specificity_score, primary_keyword
