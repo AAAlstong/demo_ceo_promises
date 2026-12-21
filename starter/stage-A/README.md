@@ -22,7 +22,8 @@ RULES    Do not choose. 3–4 rival explanations, each
          each version’s data, free or paid; no guessing.
 OUTPUT   question.md, one page: the versions, the rival
          explanations and the data each needs
-DONE     Script: none at this stage.
+DONE     Script: every fact I cite from the paper is
+         found on its page.
          Me: each explanation predicts something the
          others do not; each version names its data.
 ```
@@ -31,7 +32,7 @@ DONE     Script: none at this stage.
 one question, three versions, three rival explanations
 
 ## Gate
-- **Script:** none at this stage
+- **Script:** every fact cited from the paper is found on its page
 - **You:** each explanation predicts something the others do not
 
 If a gate fails, go back one step, fix it, and write why in decisions.md.
