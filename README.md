@@ -11,6 +11,8 @@ Journal*), taken through stages A to G with an AI agent.
   [`decisions.md`](decisions.md).
 - **The final result:** [`proposal.md`](proposal.md), a draft working-paper plan
   that a human still has to review.
+- **Handouts:** [`handouts/`](handouts/): the Prompt Pack (every brief and prompt
+  from the workshop, PDF and Word) and a two-page summary of the proposal.
 
 ## Licences of included material
 - Authors' promise database and prompts: MIT (data/raw/authors_repo/LICENSE).
