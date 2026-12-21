@@ -1,4 +1,4 @@
-# Stage F · Measurement: Measure one variable on 10 rows, and check 3 by hand
+# Stage F · Measurement: Measure one variable on 10 rows, and check 3 by hand (demonstrated in class; try it after class)
 
 ## The brief (paste it in plan mode, then edit it for your question)
 

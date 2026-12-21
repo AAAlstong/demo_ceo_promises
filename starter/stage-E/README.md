@@ -1,4 +1,4 @@
-# Stage E · Data: Get a small real sample and a log that proves it
+# Stage E · Data: Get a small real sample and a log that proves it (demonstrated in class; try it after class)
 
 ## Before you start
 
