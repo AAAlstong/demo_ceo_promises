@@ -6,7 +6,7 @@ Everything you need to take your own question through stages A to G.
 |---|---|
 | `paper/` | The reference paper (CC BY-NC-ND 4.0, unmodified) |
 | `data/` | The authors' promise database and its MIT licence: the default data for stage E |
-| `CLAUDE_template.md` | Project rules for your agent; copy it to `CLAUDE.md` and fill it in |
+| `CLAUDE_template.md` | Project rules for your agent; copy it to `AGENTS.md` (Codex) or `CLAUDE.md` (Claude) and fill it in |
 | `stage-A/` … `stage-G/` | For each stage: the brief, how to keep it small, the gate, and my files |
 
 ## How to use it
