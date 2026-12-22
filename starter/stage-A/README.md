@@ -3,7 +3,9 @@
 ## Before you start
 
 1. Put paper/Majzoubi_Murray_Mayew_2026_SMJ.pdf in lit/seed/ of your project.
-2. Write your question in notes/idea.md: one or two sentences on something the paper leaves open.
+2. Get your idea into notes/idea.md. Way 1: write one or two sentences on something the paper leaves open.
+   Way 2: talk it through with the AI: "Interview me about what interests me in this paper, one question at a time.
+   Then write my idea in notes/idea.md, in my own words." Either way, change it until it is your idea.
 3. Copy CLAUDE_template.md to CLAUDE.md and fill in your question, field and unit of analysis.
 
 ## The brief (paste it in plan mode, then edit it for your question)
